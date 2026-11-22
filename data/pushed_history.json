@@ -149,6 +149,7 @@
     "10.1007/s11423-026-10745-5",
     "10.1007/s11423-026-10746-4",
     "10.1007/s11423-026-10748-2",
+    "10.1007/s11423-026-10749-1",
     "10.1007/s11423-026-10751-7",
     "10.1007/s11423-026-10752-6",
     "10.1007/s11423-026-10753-5",
@@ -218,6 +219,7 @@
     "10.1016/j.iheduc.2026.101120",
     "10.1016/j.iheduc.2026.101121",
     "10.1016/j.iheduc.2026.101122",
+    "10.1016/j.iheduc.2026.101123",
     "10.1016/j.learninstruc.2026.102373",
     "10.1016/j.learninstruc.2026.102404",
     "10.1016/j.learninstruc.2026.102421",
@@ -259,6 +261,7 @@
     "10.1080/08923647.2026.2739005",
     "10.1080/08923647.2026.2747516",
     "10.1080/08923647.2026.2747519",
+    "10.1080/08923647.2026.2756064",
     "10.1111/bjet.70026",
     "10.1111/bjet.70028",
     "10.1111/bjet.70029",
@@ -410,6 +413,7 @@
     "63800de95abcaa13d9fc9f3d06a63f26ce047f2b",
     "679030bedad230f59167072aea1841ffa13552b9",
     "6956331d875c0756b6809135b1771daa48a568f4",
+    "696a5646cd47a57eec75b019b99f7b71ea59c50f",
     "698b3b7ab9248f028fa9f67eea7637a0fd0936a9",
     "69fdc6d9f5999a58edfe2e4b13b4156033c27525",
     "6b338134fb4508ce4cc9a2a50a31c45fbafec22b",
@@ -460,6 +464,7 @@
     "8cfe2acffac5c05dcaf644e96328b74a5eb7ce2a",
     "8d23c6af6606d8332edf0e292a596eeef7e31bf1",
     "8e8056c3c51163ef7999a6c1ed84de98dcd3bfff",
+    "8f1e2839eb08f7221f2f84d8c4553d0f08e579d6",
     "902785c031596e1b98d15a42c562efbb3ca133d6",
     "91a8a5cf9a1e63a6dbef7644a0c0846112b7a758",
     "91b2c614baa17cbf4058644cb62234c49c3a904c",
@@ -533,6 +538,7 @@
     "d10545a8b7f93f45497037b7a1800f031b705daa",
     "d298b9ff260ef401db9e36ce6fcd7571659ef763",
     "d4574b5b13894ae3baa9fc5319cdfe77dad45f70",
+    "d496df34f217f2fae69f793d346fca836858afb8",
     "d591170273739317b2e2c68b519d4a8636d38832",
     "d5b1e5b27458da74f08427cd61fbfb3b3381b777",
     "d801b419ad6a1d60e52d86085fde6d487ed6bc05",
@@ -3352,7 +3358,40 @@
       "date": "2026-11-01",
       "cited_by_count": 0,
       "abstract": ""
+    },
+    {
+      "_fp": "8f1e2839eb08f7221f2f84d8c4553d0f08e579d6",
+      "title": "Regulating Online Learning: A Review of Assessment Approaches, Regulation Strategies, and Regulation Modes",
+      "doi": "10.1080/08923647.2026.2756064",
+      "url": "https://doi.org/10.1080/08923647.2026.2756064",
+      "authors": "Lihua Yang, Zi-Gang Ge",
+      "venue": "AJDE",
+      "date": "2026-11-20",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "696a5646cd47a57eec75b019b99f7b71ea59c50f",
+      "title": "Transforming EFL learning through digital storytelling: Human-GAI collaboration and multiliteracies development",
+      "doi": "10.1016/j.iheduc.2026.101123",
+      "url": "https://doi.org/10.1016/j.iheduc.2026.101123",
+      "authors": "Hui‐Chin Yeh, Sheng-Shiang Tseng, Cheng Yueh Jao",
+      "venue": "IHE",
+      "date": "2026-11-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "d496df34f217f2fae69f793d346fca836858afb8",
+      "title": "Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions",
+      "doi": "10.1007/s11423-026-10749-1",
+      "url": "https://doi.org/10.1007/s11423-026-10749-1",
+      "authors": "Katharina Frosch, Friederike Lindauer, Carmen Winkel",
+      "venue": "ETR&D",
+      "date": "2026-11-20",
+      "cited_by_count": 0,
+      "abstract": "Instructors increasingly use chatbots to reduce their workload and to support students with individualized learning opportunities. However, there is still limited knowledge about how students engage with chatbot-based formats for practice and assessment compared to similar human-authored formats. This study examines whether chatbot-supported instruction can achieve similar outcomes with respect to"
     }
   ],
-  "last_updated": "2026-11-21T07:57:21.254462+00:00"
+  "last_updated": "2026-11-22T07:44:23.282371+00:00"
 }
