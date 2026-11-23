@@ -157,6 +157,7 @@
     "10.1007/s11423-026-10756-2",
     "10.1007/s11423-026-10758-0",
     "10.1007/s11423-026-10759-z",
+    "10.1007/s11423-026-10761-5",
     "10.1007/s11423-026-10762-4",
     "10.1007/s11423-026-10763-3",
     "10.1007/s11423-026-10764-2",
@@ -435,6 +436,7 @@
     "7650f847d962a4e020d771216d46e06584f2119d",
     "776836051fa718c6c24a2dbcf5a6e39a43a9dae9",
     "77be568fcfcbeb442b669446ce59ca3ef8b09086",
+    "7823f298234427eb3a08c99f045e1c702e94d50c",
     "78e49bd112e7f9101a4165a6fdcf279c7c904ddb",
     "7aaa4247f0e4e1ae971cc6d7d08245ad85d74f6e",
     "7abe0e7507ecc6ee40cdbbdde8f011dd1d130934",
@@ -3391,7 +3393,18 @@
       "date": "2026-11-20",
       "cited_by_count": 0,
       "abstract": "Instructors increasingly use chatbots to reduce their workload and to support students with individualized learning opportunities. However, there is still limited knowledge about how students engage with chatbot-based formats for practice and assessment compared to similar human-authored formats. This study examines whether chatbot-supported instruction can achieve similar outcomes with respect to"
+    },
+    {
+      "_fp": "7823f298234427eb3a08c99f045e1c702e94d50c",
+      "title": "Exploring metaverse technology adoption in English college education and learning performance in China: mediating effects of critical thinking and learning anxiety",
+      "doi": "10.1007/s11423-026-10761-5",
+      "url": "https://doi.org/10.1007/s11423-026-10761-5",
+      "authors": "Ying Hong",
+      "venue": "ETR&D",
+      "date": "2026-11-20",
+      "cited_by_count": 0,
+      "abstract": ""
     }
   ],
-  "last_updated": "2026-11-22T07:44:23.282371+00:00"
+  "last_updated": "2026-11-23T08:33:39.982177+00:00"
 }
