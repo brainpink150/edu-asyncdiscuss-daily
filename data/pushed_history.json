@@ -53,6 +53,7 @@
     "10.1002/jcal.70340",
     "10.1002/jcal.70341",
     "10.1002/jcal.70342",
+    "10.1002/jcal.70343",
     "10.1002/jcal.70344",
     "10.1002/jcal.70345",
     "10.1002/jcal.70346",
@@ -470,6 +471,7 @@
     "902785c031596e1b98d15a42c562efbb3ca133d6",
     "91a8a5cf9a1e63a6dbef7644a0c0846112b7a758",
     "91b2c614baa17cbf4058644cb62234c49c3a904c",
+    "91f7233402f4195a8c179f00943ac36c1319f5e5",
     "9643ae4df8e75318e1f7b317bc08ccabaaa306eb",
     "967d12f455860a820eb805fa2b81579fa256d54a",
     "9788f65e0edf9b0adc4b6aab7cf5b27b26cfb531",
@@ -3404,7 +3406,18 @@
       "date": "2026-11-20",
       "cited_by_count": 0,
       "abstract": ""
+    },
+    {
+      "_fp": "91f7233402f4195a8c179f00943ac36c1319f5e5",
+      "title": "Retrieval‐Augmented Lesson Generation With Large Language Models for Scenario‐Based Tutor Training",
+      "doi": "10.1002/jcal.70343",
+      "url": "https://doi.org/10.1002/jcal.70343",
+      "authors": "Jionghao Lin, Sandy Yiyang Zhao, Ashish Gurung, xianghui meng, Kenneth R. Koedinger",
+      "venue": "JCAL",
+      "date": "2026-10-09",
+      "cited_by_count": 0,
+      "abstract": "Background High‐impact tutoring can improve student learning, but scaling tutoring programmes requires large numbers of novice tutors. Developing high‐quality tutor‐training lessons remains a key bottleneck. Objectives This study compared post‐test performance after participants studied human‐created or LLM‐created tutor‐training materials and examined whether immediate explanatory feedback modera"
     }
   ],
-  "last_updated": "2026-11-23T08:33:39.982177+00:00"
+  "last_updated": "2026-11-24T10:39:48.872893+00:00"
 }
