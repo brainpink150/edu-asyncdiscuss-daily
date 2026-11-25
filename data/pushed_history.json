@@ -209,6 +209,7 @@
     "10.1016/j.compedu.2026.105802",
     "10.1016/j.compedu.2026.105803",
     "10.1016/j.compedu.2026.105804",
+    "10.1016/j.compedu.2026.105805",
     "10.1016/j.iheduc.2025.101058",
     "10.1016/j.iheduc.2026.101077",
     "10.1016/j.iheduc.2026.101088",
@@ -495,6 +496,7 @@
     "a2a530cf23a2b398252f46d2ff9d09d79f8d4ee4",
     "a31b87c0bd55276c16c22db235b5c73a507f91e3",
     "a44a03ba72fa70beb44452804272acc735d1e53c",
+    "a5495b7e7559bdff7f651c8adf5276f89e03877a",
     "a5a548594259de660e951db1276ee06466c71823",
     "a6ac63e6f01a1735c1f86e945585940f0e983e15",
     "a88954c360346d69e1a8386d1876835b6a6fa199",
@@ -3417,7 +3419,18 @@
       "date": "2026-10-09",
       "cited_by_count": 0,
       "abstract": "Background High‐impact tutoring can improve student learning, but scaling tutoring programmes requires large numbers of novice tutors. Developing high‐quality tutor‐training lessons remains a key bottleneck. Objectives This study compared post‐test performance after participants studied human‐created or LLM‐created tutor‐training materials and examined whether immediate explanatory feedback modera"
+    },
+    {
+      "_fp": "a5495b7e7559bdff7f651c8adf5276f89e03877a",
+      "title": "Comparing Three Instructional Arrangements for Immersive and Desktop Science Learning: A Multischool Cluster-Randomized Trial of Conceptual Understanding and Delayed Transfer",
+      "doi": "10.1016/j.compedu.2026.105805",
+      "url": "https://doi.org/10.1016/j.compedu.2026.105805",
+      "authors": "Hüseyin Ateş",
+      "venue": "C&E",
+      "date": "2026-11-01",
+      "cited_by_count": 0,
+      "abstract": ""
     }
   ],
-  "last_updated": "2026-11-24T10:39:48.872893+00:00"
+  "last_updated": "2026-11-25T09:30:41.882520+00:00"
 }
