@@ -210,6 +210,7 @@
     "10.1016/j.compedu.2026.105803",
     "10.1016/j.compedu.2026.105804",
     "10.1016/j.compedu.2026.105805",
+    "10.1016/j.compedu.2026.105806",
     "10.1016/j.iheduc.2025.101058",
     "10.1016/j.iheduc.2026.101077",
     "10.1016/j.iheduc.2026.101088",
@@ -223,6 +224,7 @@
     "10.1016/j.iheduc.2026.101121",
     "10.1016/j.iheduc.2026.101122",
     "10.1016/j.iheduc.2026.101123",
+    "10.1016/j.iheduc.2026.101125",
     "10.1016/j.learninstruc.2026.102373",
     "10.1016/j.learninstruc.2026.102404",
     "10.1016/j.learninstruc.2026.102421",
@@ -288,7 +290,10 @@
     "10.1111/bjet.70098",
     "10.1111/bjet.70100",
     "10.1111/bjet.70101",
-    "10.1111/jcal.70153"
+    "10.1111/jcal.70153",
+    "10.30191/ets.202610_29(4).rp01",
+    "10.30191/ets.202610_29(4).rp04",
+    "10.30191/ets.202610_29(4).rp11"
   ],
   "title_hashes": [
     "002b7da242e78733825663452e64b6868bb472e8",
@@ -361,6 +366,7 @@
     "344acfcf75e3ad5ebf7089d71ab5c33f8530e3c8",
     "347fb60c28f5d77599226c2bba8a2b1a18c7a0ac",
     "3489993c61a432397123f66ec7fc961b4a877f81",
+    "359d2976e0d44929122e3e5a69227769adecb1c8",
     "35ec1d9dc06b8ee5645411f13afe96423e36ce50",
     "38661111e683b1b39392eb1c85440a9e0d52be2d",
     "3abc64b0d2f6ea5823956996a58ecc41eeb088a7",
@@ -382,6 +388,7 @@
     "4a696db450079726d0749e6124d3b33a93821991",
     "4aa78a34e8ab31b2198e5ef8f2bd2a7bc7aff05d",
     "4bb483df0133296c9d0c343ce7d84c9217fcfc7a",
+    "4c0ed596ca181926b413af5b88120f73b8d48545",
     "4c1e849ae5c80e2085eaed6de570ea8e96449832",
     "4d216f44e00af20fccd6b6dedb96da716de0c73e",
     "4d29fac159ca233b7854dae2a5a35dd26ad6eacf",
@@ -439,6 +446,7 @@
     "776836051fa718c6c24a2dbcf5a6e39a43a9dae9",
     "77be568fcfcbeb442b669446ce59ca3ef8b09086",
     "7823f298234427eb3a08c99f045e1c702e94d50c",
+    "78bffc7134a57fd838a6866cb9839e83d464c6cc",
     "78e49bd112e7f9101a4165a6fdcf279c7c904ddb",
     "7aaa4247f0e4e1ae971cc6d7d08245ad85d74f6e",
     "7abe0e7507ecc6ee40cdbbdde8f011dd1d130934",
@@ -529,6 +537,7 @@
     "bf751a191207cbfb043068e90133a7fb5332eaf7",
     "c0b62bf54aba805508137b2f16c2f530da31a00e",
     "c29bb86de45ef6ba1ca2060a58673ec7fc4e0737",
+    "c58e93bab6d84ec525020c8f9e59fa18196265ba",
     "c640705fff746dd48d159059c37539232717e446",
     "c693dc69bb05412f12ca4af7e27b4ebcfcb2da40",
     "c6a4217729cebfdfb2f06e5a518e591987d5efdc",
@@ -561,6 +570,7 @@
     "e283f258faeb2e75d3fc68844f577ec66b4885d3",
     "e5b2d71af97f22de875a5a052f3a90dc22eb7803",
     "e5e4f69baf1ae5c2e063d0c087cd00a3a2d786fc",
+    "e71818a476ea8ee4dabee86a79b2e5408829ddce",
     "e73add4dd15c7ebca8ce7f62a2205777cb2c13b9",
     "e854a2a1d231cbb588dd69c8231a9d5a534e03ac",
     "e8b20c0edf6c086a612b811c9ab30efd7bf89b24",
@@ -3430,7 +3440,62 @@
       "date": "2026-11-01",
       "cited_by_count": 0,
       "abstract": ""
+    },
+    {
+      "_fp": "359d2976e0d44929122e3e5a69227769adecb1c8",
+      "title": "Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education",
+      "doi": "10.1016/j.iheduc.2026.101125",
+      "url": "https://doi.org/10.1016/j.iheduc.2026.101125",
+      "authors": "Jun Xu, Chengliang Wang, Yuying Luo, 杨海亮, Huina Wu et al.",
+      "venue": "IHE",
+      "date": "2026-11-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "e71818a476ea8ee4dabee86a79b2e5408829ddce",
+      "title": "Analyzing the impact of objective vs. subjective student engagement on performance predictions in virtual reality co-creation settings",
+      "doi": "10.30191/ets.202610_29(4).rp04",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp04",
+      "authors": "Hsin-Yun Wang and Jerry Chih-Yuan Sun",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 1,
+      "abstract": "This study examined how objective and subjective engagement data predict learning outcomes in virtual reality (VR) co-creation environments. Conducted at a public high school in northern Taiwan, 83 students participated in an 18-week online-merge-offline (OMO) VR co-creation course. Random Forest (RF) models compared objective indicators (e.g., EEG, logs, performance scores) with self-reported sur"
+    },
+    {
+      "_fp": "78bffc7134a57fd838a6866cb9839e83d464c6cc",
+      "title": "Teachers’ TPACK as Digital Capital and Its Links to Teaching and Wellbeing: Cross-Country Evidence from PISA 2022",
+      "doi": "10.1016/j.compedu.2026.105806",
+      "url": "https://doi.org/10.1016/j.compedu.2026.105806",
+      "authors": "Jan Michael Vincent Abril, Jihyun Lee, Dennis Alonzo",
+      "venue": "C&E",
+      "date": "2026-11-01",
+      "cited_by_count": 0,
+      "abstract": "This study, drawing on a large-scale international dataset of teachers (PISA 2022; N = 44,105), examined the technological components of TPACK as digital capital and their associations with teachers’ instructional and personal capital. Results showed that the relationships among TK, TPK, and TPACK - were consistent across 18 countries/education systems. Furthermore, TPACK was linked to teachers’ i"
+    },
+    {
+      "_fp": "c58e93bab6d84ec525020c8f9e59fa18196265ba",
+      "title": "Beyond ChatGPT: Evaluating pedagogical GenAI agents for enhanced teacher professional development",
+      "doi": "10.30191/ets.202610_29(4).rp01",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp01",
+      "authors": "Mu-Sheng Chen and Ting-Chia Hsu Tai-Ping Hsu, Mu-Sheng Chen, Ting-Chia Hsu",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 2,
+      "abstract": "While generative artificial intelligence (GenAI) such as ChatGPT offers potential for education, its widespread use by teachers often leads to inefficient interactions, and it lacks pedagogical structure. This can diminish learners’ engagement and increase their cognitive load, hindering effective professional development. This study investigated whether a Pedagogical GenAI Agents Teaching Mode (P"
+    },
+    {
+      "_fp": "4c0ed596ca181926b413af5b88120f73b8d48545",
+      "title": "Experience-design-implementation-based learning in programming courses: The impact of learning outcomes, learning motivation, learning anxiety, critical thinking and problem-solving tendency",
+      "doi": "10.30191/ets.202610_29(4).rp11",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp11",
+      "authors": "Lung-Chun Chang",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "Students often feel that programming logic is challenging to understand and that the learning objectives of programming courses lack real-world relevance; thus, they tend to exhibit high learning anxiety and low learning engagement in programming courses. Experiential learning models enhance students’ engagement, motivation, and learning outcomes by enabling hands-on involvement. Moreover, project"
     }
   ],
-  "last_updated": "2026-11-25T09:30:41.882520+00:00"
+  "last_updated": "2026-11-26T09:08:45.828651+00:00"
 }
