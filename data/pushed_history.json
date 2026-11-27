@@ -224,6 +224,7 @@
     "10.1016/j.iheduc.2026.101121",
     "10.1016/j.iheduc.2026.101122",
     "10.1016/j.iheduc.2026.101123",
+    "10.1016/j.iheduc.2026.101124",
     "10.1016/j.iheduc.2026.101125",
     "10.1016/j.learninstruc.2026.102373",
     "10.1016/j.learninstruc.2026.102404",
@@ -291,9 +292,13 @@
     "10.1111/bjet.70100",
     "10.1111/bjet.70101",
     "10.1111/jcal.70153",
+    "10.30191/ets.202610_29(4).pp01",
     "10.30191/ets.202610_29(4).rp01",
     "10.30191/ets.202610_29(4).rp04",
-    "10.30191/ets.202610_29(4).rp11"
+    "10.30191/ets.202610_29(4).rp06",
+    "10.30191/ets.202610_29(4).rp11",
+    "10.30191/ets.202610_29(4).rp16",
+    "10.30191/ets.202610_29(4).rp19"
   ],
   "title_hashes": [
     "002b7da242e78733825663452e64b6868bb472e8",
@@ -331,6 +336,7 @@
     "1d9d5e68f2f6e275a935fc0ff6b2b885ec70dc8b",
     "1df6d986c996a5bb7b616f3354aaa7855bd9ffe9",
     "1e4a5902a98290788993e84f3d51354cda2710ad",
+    "1f0947158c6f42e3d75418deb31f84bd76250861",
     "1fa25dcc7c4a04660655bcb5d7a5d9c5070da5e7",
     "1fef4f1a5044e2454aaad11b0a141a718f09d63c",
     "2027d4c89564386bdc5075a94fafdeaefe481fc1",
@@ -352,6 +358,7 @@
     "2d7a6b04a3794c3a5a1878267a5472a582d4b838",
     "2d84f2ca6d7dc03b5a8b87af4dd2f29caaf0ee21",
     "2e563ea75b4d3eac46cd5b2e9ec524a47a40c50d",
+    "2e810393745408767c9528d87a3b229433de5e08",
     "2ee827159d437c96e74dbe4386d338c1aba4791a",
     "2efd0ad67e3306c511a2a93b221310edff0853b0",
     "2f14cc8a8b627ad1d3749abc803edc5ca33d13fd",
@@ -384,6 +391,7 @@
     "45c1ab2f37cc53cf6f841b20e7ff1f28cc3a85fa",
     "460890277dc05ac9c9facb1eb1fc9a996bd25833",
     "467fbee23d7a45e56b91e0a5d872e14e16b7fabe",
+    "4736505beef0c5a6d992a182ea0ed59a5ef344e7",
     "4822d3f964edf7cfe11a6a1287806b214589cb0f",
     "4a696db450079726d0749e6124d3b33a93821991",
     "4aa78a34e8ab31b2198e5ef8f2bd2a7bc7aff05d",
@@ -533,6 +541,7 @@
     "bc08165626bd1a765412f3fd328cb059c76243b8",
     "bd0f53f69963127d02928bc45962ebcffb16288a",
     "bddc42d7897e516e1d0e7e453b9bf6ddab5c9050",
+    "becd82ab4336443cc4f7b07493e92111e35dcc90",
     "befd275eda5d63879bc2d9f5a628be66175e6b87",
     "bf751a191207cbfb043068e90133a7fb5332eaf7",
     "c0b62bf54aba805508137b2f16c2f530da31a00e",
@@ -572,6 +581,7 @@
     "e5e4f69baf1ae5c2e063d0c087cd00a3a2d786fc",
     "e71818a476ea8ee4dabee86a79b2e5408829ddce",
     "e73add4dd15c7ebca8ce7f62a2205777cb2c13b9",
+    "e75231551668fecae4a6175c28724d4e6cebbb0e",
     "e854a2a1d231cbb588dd69c8231a9d5a534e03ac",
     "e8b20c0edf6c086a612b811c9ab30efd7bf89b24",
     "eafffe1622ec139abb9b63ed072d48272c775def",
@@ -3495,7 +3505,62 @@
       "date": "2026-10-01",
       "cited_by_count": 0,
       "abstract": "Students often feel that programming logic is challenging to understand and that the learning objectives of programming courses lack real-world relevance; thus, they tend to exhibit high learning anxiety and low learning engagement in programming courses. Experiential learning models enhance students’ engagement, motivation, and learning outcomes by enabling hands-on involvement. Moreover, project"
+    },
+    {
+      "_fp": "2e810393745408767c9528d87a3b229433de5e08",
+      "title": "Graphic organizer–supported problem guiding, exploration, abstraction, and reflection in virtual reality-based professional training: A pilot study",
+      "doi": "10.30191/ets.202610_29(4).rp19",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp19",
+      "authors": "Hsin-Yi Hung and Chun-Chun Chang Gwo-Jen Hwang, Hsin-Yi Hung, Chun-Chun Chang",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 1,
+      "abstract": "In professional training, case-based learning which engages students in detailed scenarios reflecting real-world problems has been widely adopted. Virtual reality (VR) is increasingly utilized to provide immersive and safe learning environments. Through the authentic contexts provided by VR, students are generally guided to experience problem situations and practice problem solving following the P"
+    },
+    {
+      "_fp": "e75231551668fecae4a6175c28724d4e6cebbb0e",
+      "title": "Self-management of cognitive load in learner-controlled digital environments",
+      "doi": "10.1016/j.iheduc.2026.101124",
+      "url": "https://doi.org/10.1016/j.iheduc.2026.101124",
+      "authors": "Tzu‐Chien Liu, Yi-Chun Lin, FRED G. W. C. PAAS",
+      "venue": "IHE",
+      "date": "2026-11-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "becd82ab4336443cc4f7b07493e92111e35dcc90",
+      "title": "A capability-based framework for task allocation in human-AI collaboration",
+      "doi": "10.30191/ets.202610_29(4).pp01",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).pp01",
+      "authors": "陳年興 Nian-Shing Chen",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "Generative AI produces convincing work quickly, but this convenience breaks the link between a finished product and its author’s capability. The central problem is no longer whether AI should be used, but which parts of a task should be performed, learned, or delegated. While current frameworks in automation, self-regulated learning, cognitive offloading, and human-AI interaction illuminate facets"
+    },
+    {
+      "_fp": "4736505beef0c5a6d992a182ea0ed59a5ef344e7",
+      "title": "Effect of computational thinking professional development on in-service teachers’ teaching and their students’ learning",
+      "doi": "10.30191/ets.202610_29(4).rp06",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp06",
+      "authors": "Yuhan Dong, Hongliang Ma, Bin Jing, Qin Wang, Na Zhu and Pengcheng Cao, Hongliang Ma, Bin Jing, WANG Qin, 朱娜 et al.",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 1,
+      "abstract": "The importance of integrating computational thinking (CT) into classrooms in K-12 education has been widely recognized. However, previous studies have shown that teachers’ abilities in this area still need to be explored and improved. This study addressed this issue by designing and implementing professional development (PD) for in-service computer science (CS) teachers incorporating established e"
+    },
+    {
+      "_fp": "1f0947158c6f42e3d75418deb31f84bd76250861",
+      "title": "Spherical video-based virtual reality in English-as-a-foreign-language writing: Effects on the L2 Motivational Self System and writing performance",
+      "doi": "10.30191/ets.202610_29(4).rp16",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp16",
+      "authors": "Sanki Zuquan Shao, Michael Yi-Chao Jiang, Morris Siu-Yung Jong, Bin Shen, Di Zou and Ching Sing Chai, Michael Yi‐Chao Jiang, Morris Siu–Yung Jong, Bin Shen, Di Zou et al.",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "Traditional writing instruction often uses verbal prompts and topics that may not be relatable to language learners, making expression challenging for those lacking firsthand experience. Spherical video-based virtual reality (SVVR) offers an immersive solution by placing learners in authentic and culturally relevant contexts, fostering meaningful writing. Unlike traditional computer-generated virt"
     }
   ],
-  "last_updated": "2026-11-26T09:08:45.828651+00:00"
+  "last_updated": "2026-11-27T09:24:38.387899+00:00"
 }
