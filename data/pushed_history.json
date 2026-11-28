@@ -294,11 +294,16 @@
     "10.1111/jcal.70153",
     "10.30191/ets.202610_29(4).pp01",
     "10.30191/ets.202610_29(4).rp01",
+    "10.30191/ets.202610_29(4).rp03",
     "10.30191/ets.202610_29(4).rp04",
     "10.30191/ets.202610_29(4).rp06",
+    "10.30191/ets.202610_29(4).rp08",
     "10.30191/ets.202610_29(4).rp11",
+    "10.30191/ets.202610_29(4).rp14",
     "10.30191/ets.202610_29(4).rp16",
-    "10.30191/ets.202610_29(4).rp19"
+    "10.30191/ets.202610_29(4).rp18",
+    "10.30191/ets.202610_29(4).rp19",
+    "10.30191/ets.202610_29(4).rp20"
   ],
   "title_hashes": [
     "002b7da242e78733825663452e64b6868bb472e8",
@@ -308,6 +313,7 @@
     "0414fcdc58c2ca38f4c0f00a6e567af4cc68c967",
     "0495ba3167b3bfea6408eeaaa3b357c62d6ea40f",
     "051f2201d3ab7fa279b5227320a919651cc40311",
+    "0600c4f5e55d8d18a1295f14697d74b4f193c7fd",
     "078cc5dde6b5d2108c264f14858726e13c185d0f",
     "0868b204c61d7c3686ffdb406664d09532403f70",
     "089d506a116972080895095247e6986216bdac81",
@@ -366,6 +372,7 @@
     "32245030a9b56d90e0b3b123eea7b8c2034ae33c",
     "325bd5632a944004c0279f3939326d39eb6781d7",
     "3295c0b95e6071df9ccd04bd0a44993329dfb796",
+    "32cc8bcb0b5bdcf8a51ab1299bc92abe8c57ecf5",
     "3376729912eb78ea5d1c96c97f0d9a305ed1ea7b",
     "33a4d7921d5e01dd02b1aaeba627b5ca068130c5",
     "340b697a60ec815105ddc79eb59276cab87fe824",
@@ -456,6 +463,7 @@
     "7823f298234427eb3a08c99f045e1c702e94d50c",
     "78bffc7134a57fd838a6866cb9839e83d464c6cc",
     "78e49bd112e7f9101a4165a6fdcf279c7c904ddb",
+    "7916bcb707039e0ea0fc90e2b3ad5e389f61a6e1",
     "7aaa4247f0e4e1ae971cc6d7d08245ad85d74f6e",
     "7abe0e7507ecc6ee40cdbbdde8f011dd1d130934",
     "7b8504773dbf1a060ae0203f260fe5c4609d5e33",
@@ -484,8 +492,10 @@
     "8cfe2acffac5c05dcaf644e96328b74a5eb7ce2a",
     "8d23c6af6606d8332edf0e292a596eeef7e31bf1",
     "8e8056c3c51163ef7999a6c1ed84de98dcd3bfff",
+    "8f09a9d9c55fbdaa6f7b3e839eebf0eaf2fba24d",
     "8f1e2839eb08f7221f2f84d8c4553d0f08e579d6",
     "902785c031596e1b98d15a42c562efbb3ca133d6",
+    "908ea42aed6649daa8dde32b87a8be13ae740683",
     "91a8a5cf9a1e63a6dbef7644a0c0846112b7a758",
     "91b2c614baa17cbf4058644cb62234c49c3a904c",
     "91f7233402f4195a8c179f00943ac36c1319f5e5",
@@ -3560,7 +3570,62 @@
       "date": "2026-10-01",
       "cited_by_count": 0,
       "abstract": "Traditional writing instruction often uses verbal prompts and topics that may not be relatable to language learners, making expression challenging for those lacking firsthand experience. Spherical video-based virtual reality (SVVR) offers an immersive solution by placing learners in authentic and culturally relevant contexts, fostering meaningful writing. Unlike traditional computer-generated virt"
+    },
+    {
+      "_fp": "7916bcb707039e0ea0fc90e2b3ad5e389f61a6e1",
+      "title": "Integrating ChatGPT into digital material design on socioscientific issues: Teacher candidates’ reflections on a three-phase design process",
+      "doi": "10.30191/ets.202610_29(4).rp20",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp20",
+      "authors": "Banu Avşar Erümit and Ayşegül Yılmazer Göçer",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "This study investigates how science and social studies teacher candidates (TCs) integrate ChatGPT, an AI-powered tool, into the development of digital instructional materials on socioscientific issues (SSIs). Conducted with 45 TCs in Turkiye, the study employed a phenomenological design and collected data through pre- and post-interviews, weekly reflections, initial drafts, ChatGPT conversations, "
+    },
+    {
+      "_fp": "908ea42aed6649daa8dde32b87a8be13ae740683",
+      "title": "Measuring digital inequality among K-12 teachers: Construction of a comprehensive index system",
+      "doi": "10.30191/ets.202610_29(4).rp03",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp03",
+      "authors": "Zhi-Xian Zhong and Ran-Xi Yan Xiao-Fen Shi, Zhi-Xian Zhong, Ran-Xi Yan",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "Amid the global trend toward educational digitalization, the concept of human-machine collaboration is reshaping the ecosystem of basic education. However, the digital transformation of K-12 education faces profound challenges. Uneven resource allocation has led to a pronounced stratification pattern, resulting in a widening digital divide among K-12 teachers. This divide has emerged as a critical"
+    },
+    {
+      "_fp": "32cc8bcb0b5bdcf8a51ab1299bc92abe8c57ecf5",
+      "title": "Effects of ChatGPT on academic writing: A systematic review",
+      "doi": "10.30191/ets.202610_29(4).rp14",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp14",
+      "authors": "Norhakimah Khaiessa Ahmad and Lilliati Ismail Zhen Zou, Norhakimah Khaiessa Ahmad, Lilliati Ismail",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "Academic writing is important in English as a foreign language (EFL) research and education, but it is difficult for teachers and students to teach and learn about the organized expression of ideas, evidence-based arguments, and logical reasoning. Advances in generative artificial intelligence (GenAI) now offer new opportunities to solve these challenges. In particular, the Chat Generative Pre-Tra"
+    },
+    {
+      "_fp": "0600c4f5e55d8d18a1295f14697d74b4f193c7fd",
+      "title": "AI’nspired: Evaluating AI-generated versus web images as sources of design inspiration",
+      "doi": "10.30191/ets.202610_29(4).rp08",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp08",
+      "authors": "Ewa Angoneze-Grela, Barbara Linowiecka, Magda Matuszewska, Łukasz Borak, Jakub Jagła, Marcin Kapiszewski, Marcel Rojewski, Adam Tomys and Dariusz Brzezinski, Barbara Linowiecka, Magda Matuszewska, Łukasz Borak, Jakub Jagła et al.",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "Recent advances in image-generative artificial intelligence (AI) have provided designers with powerful tools for quickly exploring and iterating on their creative concepts. However, the effectiveness of different sources of inspiration in supporting design development remains underexplored, particularly within design education. This study examines the impact of AI-generated images versus web-sourc"
+    },
+    {
+      "_fp": "8f09a9d9c55fbdaa6f7b3e839eebf0eaf2fba24d",
+      "title": "Toward trustworthy AI in education: Stakeholders’ risk perceptions in Korea’s AI digital textbook implementation",
+      "doi": "10.30191/ets.202610_29(4).rp18",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp18",
+      "authors": "Sangmin-Michelle Lee and Nam Ju Kim Junseong Bang, Sangmin-Michelle Lee, Nam Ju Kim",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "As artificial intelligence (AI) becomes increasingly embedded in educational systems, concerns about its ethical, technical, and social risks are growing, particularly in large-scale deployments such as Korea’s nationwide AI-powered digital textbook (AIDT) initiative. Despite growing discourse on AI ethics, there remains a critical gap in empirical research that compares how different stakeholder "
     }
   ],
-  "last_updated": "2026-11-27T09:24:38.387899+00:00"
+  "last_updated": "2026-11-28T08:39:52.435852+00:00"
 }
