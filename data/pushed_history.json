@@ -291,12 +291,14 @@
     "10.1111/bjet.70098",
     "10.1111/bjet.70100",
     "10.1111/bjet.70101",
+    "10.1111/bjet.70103",
     "10.1111/jcal.70153",
     "10.30191/ets.202610_29(4).pp01",
     "10.30191/ets.202610_29(4).rp01",
     "10.30191/ets.202610_29(4).rp03",
     "10.30191/ets.202610_29(4).rp04",
     "10.30191/ets.202610_29(4).rp06",
+    "10.30191/ets.202610_29(4).rp07",
     "10.30191/ets.202610_29(4).rp08",
     "10.30191/ets.202610_29(4).rp11",
     "10.30191/ets.202610_29(4).rp14",
@@ -496,6 +498,7 @@
     "8f1e2839eb08f7221f2f84d8c4553d0f08e579d6",
     "902785c031596e1b98d15a42c562efbb3ca133d6",
     "908ea42aed6649daa8dde32b87a8be13ae740683",
+    "90911bc8157f1f92b1453bdbf62f1420754b7bdf",
     "91a8a5cf9a1e63a6dbef7644a0c0846112b7a758",
     "91b2c614baa17cbf4058644cb62234c49c3a904c",
     "91f7233402f4195a8c179f00943ac36c1319f5e5",
@@ -508,6 +511,7 @@
     "9a2a60771cf67e1b2b80538aaf7603f3080e893a",
     "9a4b6921100e431e2b662d045acf463c75011729",
     "9ac74cbe9c85c8b5db162086251b3fa4655f26b7",
+    "9b2087a6a2d732fe91a2fc887674e276197efdc6",
     "9c38fa9698680e3559f88f56e93cbf6caec2804b",
     "9cd35ea3d09e5698190c24e394b7252b7d1bfab4",
     "9d77d2cad67d575751f248ab3ece334a9d6d47e4",
@@ -3625,7 +3629,29 @@
       "date": "2026-10-01",
       "cited_by_count": 0,
       "abstract": "As artificial intelligence (AI) becomes increasingly embedded in educational systems, concerns about its ethical, technical, and social risks are growing, particularly in large-scale deployments such as Korea’s nationwide AI-powered digital textbook (AIDT) initiative. Despite growing discourse on AI ethics, there remains a critical gap in empirical research that compares how different stakeholder "
+    },
+    {
+      "_fp": "9b2087a6a2d732fe91a2fc887674e276197efdc6",
+      "title": "Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development",
+      "doi": "10.1111/bjet.70103",
+      "url": "https://doi.org/10.1111/bjet.70103",
+      "authors": "Jianxin Shang, Wei Wang, Jingwen Wang, Xiaohui Chen",
+      "venue": "BJET",
+      "date": "2026-11-26",
+      "cited_by_count": 0,
+      "abstract": "Generative artificial intelligence (GenAI) offers new opportunities for inclusive learning in special education. However, little is known about how deaf or hard of hearing (DHH) students engage with GenAI and how their engagement relates to digital literacy development. This study investigated the relationship between GenAI use behaviours and digital literacy gains among hearing‐impaired students "
+    },
+    {
+      "_fp": "90911bc8157f1f92b1453bdbf62f1420754b7bdf",
+      "title": "Leveraging project management platform and learning dashboard to enhance data analytics and project management competencies for in-service students",
+      "doi": "10.30191/ets.202610_29(4).rp07",
+      "url": "https://doi.org/10.30191/ets.202610_29(4).rp07",
+      "authors": "Kai-Hsiang Yu and Shu-Ming Wang Hui-Chun Hung, Kai-Hsiang Yu, Shu-Ming Wang",
+      "venue": "ET&S",
+      "date": "2026-10-01",
+      "cited_by_count": 0,
+      "abstract": "In the era of big data, a lack of project management and data analytics skills may hinder students’ ability to effectively manage projects and advance their careers. This study explores applying project management principles in a master’s program curriculum to enhance students’ learning outcomes. This study aims to utilize the Trello platform and follow the five main project management processes, "
     }
   ],
-  "last_updated": "2026-11-28T08:39:52.435852+00:00"
+  "last_updated": "2026-11-29T08:16:54.932778+00:00"
 }
