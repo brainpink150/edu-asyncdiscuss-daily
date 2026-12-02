@@ -154,6 +154,7 @@
     "10.1007/s11423-026-10751-7",
     "10.1007/s11423-026-10752-6",
     "10.1007/s11423-026-10753-5",
+    "10.1007/s11423-026-10754-4",
     "10.1007/s11423-026-10755-3",
     "10.1007/s11423-026-10756-2",
     "10.1007/s11423-026-10758-0",
@@ -261,6 +262,7 @@
     "10.1016/j.learninstruc.2026.102501",
     "10.1016/j.learninstruc.2026.102502",
     "10.1016/j.learninstruc.2026.102503",
+    "10.1016/j.learninstruc.2026.102507",
     "10.1080/08923647.2026.2715218",
     "10.1080/08923647.2026.2719280",
     "10.1080/08923647.2026.2724654",
@@ -332,6 +334,7 @@
     "0ede04b2018c5319d69bd026a7dffea05f3894f8",
     "0f5b7868fd0793809c5b269c61f396d23fbafcf3",
     "117614d2e3627772c5db3e87a68793e2eb65702d",
+    "118a413c5d7165f6880b27c24c72ea81ab322d62",
     "12579c1f082dc983dcf1bd3ae1fc16cf2c9b02f1",
     "14f73fe3138db5b14361829acaa564f55eae856a",
     "161a4a044afd0e65059c74b27d25b3e473d166bd",
@@ -552,6 +555,7 @@
     "b4169db367df2f63e626bd24b1dcbd2891b861b5",
     "b4d792b0c56850d7f5557287c1cc61640581bd24",
     "b55da4c633833ae9c097a50dcc69b47c55bd829d",
+    "b63bfa68fa8f9325605fdcfabac95212d7f3e860",
     "b8a4830b9cae4f27cb4955c44a7c5383df9cae2a",
     "b9aa485afaafc76196b72c938ee8657790aa1650",
     "ba2d76f6d8e7381463184f376e924688e8a41c2d",
@@ -3690,7 +3694,29 @@
       "date": "2026-10-01",
       "cited_by_count": 1,
       "abstract": "Research has highlighted the importance of self-regulated learning (SRL) for personal development and lifelong learning. Therefore, it is essential to foster SRL skills in learners from a young age to prepare them to adapt to and succeed in a rapidly changing world. Generative AI (GenAI) tools offer significant potential for helping learners develop these skills through immediate, individualised f"
+    },
+    {
+      "_fp": "118a413c5d7165f6880b27c24c72ea81ab322d62",
+      "title": "Developing responsible GenAI use through authentic tasks: middle school girls’ role-based prompting in cybersecurity video creation",
+      "doi": "10.1007/s11423-026-10754-4",
+      "url": "https://doi.org/10.1007/s11423-026-10754-4",
+      "authors": "Marc T. Sager, Candace Walkington, Saki Milton",
+      "venue": "ETR&D",
+      "date": "2026-12-01",
+      "cited_by_count": 0,
+      "abstract": "Generative artificial intelligence (GenAI) is rapidly becoming integrated into educational contexts, raising critical questions about ethical use, human agency, and equitable access to AI literacy development. Research has explored GenAI in STEM contexts, yet little empirical work has examined how students from underrepresented communities develop ethical AI literacy through authentic GenAI-mediat"
+    },
+    {
+      "_fp": "b63bfa68fa8f9325605fdcfabac95212d7f3e860",
+      "title": "Interrelations among metacognitive control, working memory, and learning",
+      "doi": "10.1016/j.learninstruc.2026.102507",
+      "url": "https://doi.org/10.1016/j.learninstruc.2026.102507",
+      "authors": "Eileen Rüegg, Katharina Zimmermann, Mariëtte H. van Loon",
+      "venue": "L&I",
+      "date": "2026-11-30",
+      "cited_by_count": 0,
+      "abstract": "Background Metacognitive control is the ability to use evaluations of one’s own learning to guide study decisions, such as selecting material for restudy. Working memory (WM) refers to the ability to maintain and process information simultaneously. Both are important for learning and may rely on similar cognitive processes. This raises questions about whether they are related and how each uniquely"
     }
   ],
-  "last_updated": "2026-11-30T09:25:03.871219+00:00"
+  "last_updated": "2026-12-02T22:21:47.525672+00:00"
 }
