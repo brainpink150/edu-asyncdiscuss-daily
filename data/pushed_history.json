@@ -271,6 +271,7 @@
     "10.1016/j.learninstruc.2026.102501",
     "10.1016/j.learninstruc.2026.102502",
     "10.1016/j.learninstruc.2026.102503",
+    "10.1016/j.learninstruc.2026.102504",
     "10.1016/j.learninstruc.2026.102507",
     "10.1080/08923647.2026.2715218",
     "10.1080/08923647.2026.2719280",
@@ -582,6 +583,7 @@
     "bf751a191207cbfb043068e90133a7fb5332eaf7",
     "c0b62bf54aba805508137b2f16c2f530da31a00e",
     "c29bb86de45ef6ba1ca2060a58673ec7fc4e0737",
+    "c47cd926c17f856d3e23a0e9a003982a1c7c5de3",
     "c58e93bab6d84ec525020c8f9e59fa18196265ba",
     "c640705fff746dd48d159059c37539232717e446",
     "c693dc69bb05412f12ca4af7e27b4ebcfcb2da40",
@@ -3846,7 +3848,18 @@
       "date": "2026-12-01",
       "cited_by_count": 0,
       "abstract": "Background Collaborative argumentation, as an essential skill in the 21st century, benefits meaningful learning. Individual preparation before collaborative argumentation enables students to bring diverse perspectives to the group discussions. However, incorporating individual preparation into student learning does not necessarily lead to better performance. Objectives Therefore, this study aimed "
+    },
+    {
+      "_fp": "c47cd926c17f856d3e23a0e9a003982a1c7c5de3",
+      "title": "An imputation approach to estimating grade inflation",
+      "doi": "10.1016/j.learninstruc.2026.102504",
+      "url": "https://doi.org/10.1016/j.learninstruc.2026.102504",
+      "authors": "T. Tan, Tim Fütterer, Trude Nilsen, Steffen Zitzmann",
+      "venue": "L&I",
+      "date": "2026-12-03",
+      "cited_by_count": 0,
+      "abstract": "Background: COVID-19 brought about severe disruptions to instruction and learning worldwide. Amid the turbulence, students’ grades continued to increase, leading to speculation about grade inflation. Isolating the pandemic effect from background grade growth, however, remains difficult when comparing historical grade data. Aims: This study investigated grade inflation in Norway using an innovative"
     }
   ],
-  "last_updated": "2026-12-05T08:45:17.648330+00:00"
+  "last_updated": "2026-12-06T08:30:39.676869+00:00"
 }
