@@ -92,6 +92,7 @@
     "10.1002/jcal.70388",
     "10.1002/jcal.70389",
     "10.1002/jcal.70391",
+    "10.1002/jcal.70397",
     "10.1007/s11423-025-10549-z",
     "10.1007/s11423-026-10603-4",
     "10.1007/s11423-026-10635-w",
@@ -325,6 +326,7 @@
   ],
   "title_hashes": [
     "002b7da242e78733825663452e64b6868bb472e8",
+    "00955e8bfb3d0b430f3ef8434a3b6f099b8d9ca9",
     "02863cb891527f8dffdfd5244846d5313a48915e",
     "02c6760f898ef2bed6111cd52ae81da6a945452c",
     "0400e576b740eebcb323832cbe452bfbec841167",
@@ -3859,7 +3861,18 @@
       "date": "2026-12-03",
       "cited_by_count": 0,
       "abstract": "Background: COVID-19 brought about severe disruptions to instruction and learning worldwide. Amid the turbulence, students’ grades continued to increase, leading to speculation about grade inflation. Isolating the pandemic effect from background grade growth, however, remains difficult when comparing historical grade data. Aims: This study investigated grade inflation in Norway using an innovative"
+    },
+    {
+      "_fp": "00955e8bfb3d0b430f3ef8434a3b6f099b8d9ca9",
+      "title": "Revisiting Two‐Decade Innovation of Personalised Mobile‐Assisted Language Learning in the Era of Artificial Intelligence: A Comparative Survey",
+      "doi": "10.1002/jcal.70397",
+      "url": "https://doi.org/10.1002/jcal.70397",
+      "authors": "Rui Fang Li",
+      "venue": "JCAL",
+      "date": "2026-12-04",
+      "cited_by_count": 0,
+      "abstract": "Background Despite the significant attention given to personalised mobile‐assisted language learning (PMALL), current knowledge of its research trends over the past two decades remains limited, which calls for a systematic review of its evolution over this period. Objectives In response to the swift development in artificial intelligence (AI)‐driven personalised language learning technologies, thi"
     }
   ],
-  "last_updated": "2026-12-06T08:30:39.676869+00:00"
+  "last_updated": "2026-12-07T09:24:00.234381+00:00"
 }
