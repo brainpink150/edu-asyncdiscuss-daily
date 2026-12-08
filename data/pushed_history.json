@@ -204,6 +204,7 @@
     "10.1016/j.compedu.2026.105762",
     "10.1016/j.compedu.2026.105763",
     "10.1016/j.compedu.2026.105764",
+    "10.1016/j.compedu.2026.105765",
     "10.1016/j.compedu.2026.105766",
     "10.1016/j.compedu.2026.105767",
     "10.1016/j.compedu.2026.105768",
@@ -274,6 +275,7 @@
     "10.1016/j.learninstruc.2026.102503",
     "10.1016/j.learninstruc.2026.102504",
     "10.1016/j.learninstruc.2026.102507",
+    "10.1016/j.learninstruc.2026.102519",
     "10.1080/08923647.2026.2715218",
     "10.1080/08923647.2026.2719280",
     "10.1080/08923647.2026.2724654",
@@ -355,6 +357,7 @@
     "1797dadd6d9b631a953a0209ca6682b85dc55bb4",
     "181628478f7102fcc0c3a793b9657fa49d95460c",
     "189e68dc32864aae2d82e435a7ff6347ea9c2e52",
+    "1984a68b782e99e07884c7987b77316cdea5a45c",
     "1aa7373cbfb9e4db47da5da19fca44dd61ca4c2d",
     "1b06cc21bcf41d9d86f86d3b2813e9bb315f8adb",
     "1b07ae58e86385fb51d341109d462e8aa47d3dca",
@@ -395,6 +398,7 @@
     "325bd5632a944004c0279f3939326d39eb6781d7",
     "3295c0b95e6071df9ccd04bd0a44993329dfb796",
     "32cc8bcb0b5bdcf8a51ab1299bc92abe8c57ecf5",
+    "32d29ce4d6970cbd38d57b51503979aa552c0eec",
     "3376729912eb78ea5d1c96c97f0d9a305ed1ea7b",
     "33a4d7921d5e01dd02b1aaeba627b5ca068130c5",
     "340b697a60ec815105ddc79eb59276cab87fe824",
@@ -3872,7 +3876,29 @@
       "date": "2026-12-04",
       "cited_by_count": 0,
       "abstract": "Background Despite the significant attention given to personalised mobile‐assisted language learning (PMALL), current knowledge of its research trends over the past two decades remains limited, which calls for a systematic review of its evolution over this period. Objectives In response to the swift development in artificial intelligence (AI)‐driven personalised language learning technologies, thi"
+    },
+    {
+      "_fp": "1984a68b782e99e07884c7987b77316cdea5a45c",
+      "title": "Peer Tutoring in Preschool Problem-Solving: Process Insights",
+      "doi": "10.1016/j.learninstruc.2026.102519",
+      "url": "https://doi.org/10.1016/j.learninstruc.2026.102519",
+      "authors": "Zuzana Petrová, Marek Urban, Kamila Urban",
+      "venue": "L&I",
+      "date": "2026-12-05",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "32d29ce4d6970cbd38d57b51503979aa552c0eec",
+      "title": "Interpreting aberrant testing events in remote assessments: Innocuous or malicious?",
+      "doi": "10.1016/j.compedu.2026.105765",
+      "url": "https://doi.org/10.1016/j.compedu.2026.105765",
+      "authors": "William C. M. Belzak, Yigal Attali, Basim Baig, Rose Hastings, Connor Brem et al.",
+      "venue": "C&E",
+      "date": "2026-10-13",
+      "cited_by_count": 0,
+      "abstract": "Remote assessments are increasingly utilized in education and professional certification due to their accessibility and convenience. However, ensuring test security in these environments presents significant challenges, particularly in distinguishing between innocuous activity and more malicious behaviors. To address this, we introduce the Continuum of Deception (COD) framework, which ranks aberra"
     }
   ],
-  "last_updated": "2026-12-07T09:24:00.234381+00:00"
+  "last_updated": "2026-12-08T11:37:27.816111+00:00"
 }
