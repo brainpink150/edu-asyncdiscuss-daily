@@ -92,6 +92,7 @@
     "10.1002/jcal.70388",
     "10.1002/jcal.70389",
     "10.1002/jcal.70391",
+    "10.1002/jcal.70392",
     "10.1002/jcal.70397",
     "10.1007/s11423-025-10549-z",
     "10.1007/s11423-026-10603-4",
@@ -172,6 +173,7 @@
     "10.1007/s11423-026-10762-4",
     "10.1007/s11423-026-10763-3",
     "10.1007/s11423-026-10764-2",
+    "10.1007/s11423-026-10769-x",
     "10.1016/j.compedu.2025.105472",
     "10.1016/j.compedu.2025.105485",
     "10.1016/j.compedu.2025.105492",
@@ -223,6 +225,7 @@
     "10.1016/j.compedu.2026.105805",
     "10.1016/j.compedu.2026.105806",
     "10.1016/j.compedu.2026.105816",
+    "10.1016/j.compedu.2026.105817",
     "10.1016/j.compedu.2026.105819",
     "10.1016/j.iheduc.2025.101058",
     "10.1016/j.iheduc.2026.101077",
@@ -509,6 +512,7 @@
     "7f42b59b5250cc69bf2a9e0ae0a55db1ba536082",
     "7fc5d4399ca18ee0843ca61317776183bbbdc840",
     "7ff3b2f42bdc8060aa2c3f49efd1a3eaa03d0f2c",
+    "805aea5049a5d7b70e1e84508f2623f7bbfc3b69",
     "81e24a689c32ef90cee9763ae70a82450ad8f09b",
     "84235fdda060204270fdcdf6692fac5dd5dba354",
     "8484399b6c651ce0b982490c0d81f1ac24c76ef9",
@@ -616,6 +620,7 @@
     "d004433b9f8faa3b65e8145507fce3838421c7f2",
     "d10545a8b7f93f45497037b7a1800f031b705daa",
     "d298b9ff260ef401db9e36ce6fcd7571659ef763",
+    "d2bdcd56cb9c883b4510440ba5f51453d8de4404",
     "d4574b5b13894ae3baa9fc5319cdfe77dad45f70",
     "d496df34f217f2fae69f793d346fca836858afb8",
     "d591170273739317b2e2c68b519d4a8636d38832",
@@ -659,7 +664,8 @@
     "f54913cdaf83dbb2c55fd621539b0933f3aa373b",
     "f754e0ceb462d5617756aecc5bad9d9308b14c3e",
     "f99a76c53b987d45aa120fc99f9644af6230db69",
-    "fb99208c2190ef51da6de158818c6bf9740350e4"
+    "fb99208c2190ef51da6de158818c6bf9740350e4",
+    "ff994a2ab0e040b64b6cbc9f4f0e3940977d4b10"
   ],
   "papers": [
     {
@@ -3950,7 +3956,40 @@
       "date": "2026-12-01",
       "cited_by_count": 0,
       "abstract": ""
+    },
+    {
+      "_fp": "d2bdcd56cb9c883b4510440ba5f51453d8de4404",
+      "title": "Integrating a generative AI-powered tutor agent with adaptive and fixed heuristic scaffolding: Effects on primary school students’ learning outcomes, AI literacy, dialogue depth, and human-AI dialogue transition patterns",
+      "doi": "10.1016/j.compedu.2026.105817",
+      "url": "https://doi.org/10.1016/j.compedu.2026.105817",
+      "authors": "Yuru Lin, Yi Zhang, Yun‐Fang Tu, Yijie Lu, Qing Li et al.",
+      "venue": "C&E",
+      "date": "2026-12-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "ff994a2ab0e040b64b6cbc9f4f0e3940977d4b10",
+      "title": "The impact of problem-solving aids on children’s learning of computational thinking and their problem-solving strategies",
+      "doi": "10.1007/s11423-026-10769-x",
+      "url": "https://doi.org/10.1007/s11423-026-10769-x",
+      "authors": "Michael Tscholl, Youjung Jung, Wei‐Chen Hung",
+      "venue": "ETR&D",
+      "date": "2026-12-09",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "805aea5049a5d7b70e1e84508f2623f7bbfc3b69",
+      "title": "Meta‐Awareness of Mind Wandering: Examining Effects of Self‐Regulated Learning, Interpolated Testing and Self‐Explanation",
+      "doi": "10.1002/jcal.70392",
+      "url": "https://doi.org/10.1002/jcal.70392",
+      "authors": "Daniel Ebbert, Alrike Claassen, Natasha J. Wilson, Srécko Joksimovíc, Negin Mirriahi et al.",
+      "venue": "JCAL",
+      "date": "2026-12-09",
+      "cited_by_count": 0,
+      "abstract": "Background Mind wandering is a common experience for students that negatively impacts learning outcomes. Research has attempted to mitigate the impact by including interpolated testing in the context of learning from videos. The results of these studies are mixed and indicate that interpolated testing may not have a practical effect on increasing meta‐awareness of mind wandering. Objectives In the"
     }
   ],
-  "last_updated": "2026-12-09T12:18:43.252112+00:00"
+  "last_updated": "2026-12-10T15:00:45.316398+00:00"
 }
