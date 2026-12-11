@@ -93,6 +93,7 @@
     "10.1002/jcal.70389",
     "10.1002/jcal.70391",
     "10.1002/jcal.70392",
+    "10.1002/jcal.70396",
     "10.1002/jcal.70397",
     "10.1007/s11423-025-10549-z",
     "10.1007/s11423-026-10603-4",
@@ -173,6 +174,7 @@
     "10.1007/s11423-026-10762-4",
     "10.1007/s11423-026-10763-3",
     "10.1007/s11423-026-10764-2",
+    "10.1007/s11423-026-10768-y",
     "10.1007/s11423-026-10769-x",
     "10.1016/j.compedu.2025.105472",
     "10.1016/j.compedu.2025.105485",
@@ -227,6 +229,7 @@
     "10.1016/j.compedu.2026.105816",
     "10.1016/j.compedu.2026.105817",
     "10.1016/j.compedu.2026.105819",
+    "10.1016/j.compedu.2026.105820",
     "10.1016/j.iheduc.2025.101058",
     "10.1016/j.iheduc.2026.101077",
     "10.1016/j.iheduc.2026.101088",
@@ -347,6 +350,7 @@
     "0868b204c61d7c3686ffdb406664d09532403f70",
     "089d506a116972080895095247e6986216bdac81",
     "08daef7c986b313b7fe9f44c275ff8d37339401c",
+    "0984ce908cd6babd391667f567cd12f1be80076e",
     "0a4c79734b562d0c59051076b21a83d3c2880e5c",
     "0ad35445a314183c7b021dfbe175c69a4175e5c3",
     "0ae1a03f6be9c68e8b4ce3c7db088e94e6e90fd3",
@@ -461,6 +465,7 @@
     "58881bd1e08893ae4939547f6d0570d89ae2f6dc",
     "59c419670115f3bef6bbc26ac1f96aefb44f2f5f",
     "5a638e8e07495b1d0ca4a10131a25448b7201178",
+    "5add687fae620435bffc0685b4953ff774ddd388",
     "5b117a9bf88935b3ece4334bb691f41d78e3a902",
     "5dbe3b387164d911d28edd934d4701bcce85424c",
     "5e083eb7babc3244e5f418980441137bb91ce22f",
@@ -662,6 +667,7 @@
     "f39d8c80ebc24cdf8b195d199c72c6ae2b945841",
     "f49508b67e916c05550cca488e3fb51807a7f289",
     "f54913cdaf83dbb2c55fd621539b0933f3aa373b",
+    "f6f7bad8e9357d7f095860b82594c66066110467",
     "f754e0ceb462d5617756aecc5bad9d9308b14c3e",
     "f99a76c53b987d45aa120fc99f9644af6230db69",
     "fb99208c2190ef51da6de158818c6bf9740350e4",
@@ -3989,7 +3995,40 @@
       "date": "2026-12-09",
       "cited_by_count": 0,
       "abstract": "Background Mind wandering is a common experience for students that negatively impacts learning outcomes. Research has attempted to mitigate the impact by including interpolated testing in the context of learning from videos. The results of these studies are mixed and indicate that interpolated testing may not have a practical effect on increasing meta‐awareness of mind wandering. Objectives In the"
+    },
+    {
+      "_fp": "f6f7bad8e9357d7f095860b82594c66066110467",
+      "title": "Supporting Video‐Based Learning With System‐Assigned Animated Pedagogical Agents as Virtual Learning Companions",
+      "doi": "10.1002/jcal.70396",
+      "url": "https://doi.org/10.1002/jcal.70396",
+      "authors": "Zhongling Pi, Jiayu Wang, Xiying Li, Wanying Lu",
+      "venue": "JCAL",
+      "date": "2026-12-09",
+      "cited_by_count": 0,
+      "abstract": "Background With advances in educational technology, companions in learning environments are no longer limited to human companions. Virtual learning companions implemented as animated pedagogical agents (APAs) can now be integrated into video‐based learning environments. Unlike human companions, virtual companions implemented as APAs offer flexible design possibilities, allowing their characteristi"
+    },
+    {
+      "_fp": "5add687fae620435bffc0685b4953ff774ddd388",
+      "title": "Examining factors in a professional development program on teachers’ implementation of integrated AI curriculum",
+      "doi": "10.1007/s11423-026-10768-y",
+      "url": "https://doi.org/10.1007/s11423-026-10768-y",
+      "authors": "Shenghua Zha, Woei Hung, Na Gong, Jinhui Wang, Silas Leavesley et al.",
+      "venue": "ETR&D",
+      "date": "2026-12-09",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "0984ce908cd6babd391667f567cd12f1be80076e",
+      "title": "The Intelligent SQD-model: Strategies for the development of teachers’ AI competencies",
+      "doi": "10.1016/j.compedu.2026.105820",
+      "url": "https://doi.org/10.1016/j.compedu.2026.105820",
+      "authors": "Tian Zhou, Jo Tondeur, Thibaut Cromphaut",
+      "venue": "C&E",
+      "date": "2026-12-01",
+      "cited_by_count": 0,
+      "abstract": ""
     }
   ],
-  "last_updated": "2026-12-10T15:00:45.316398+00:00"
+  "last_updated": "2026-12-11T16:02:41.860655+00:00"
 }
