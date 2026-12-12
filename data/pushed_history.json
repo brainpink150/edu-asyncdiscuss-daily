@@ -93,6 +93,7 @@
     "10.1002/jcal.70389",
     "10.1002/jcal.70391",
     "10.1002/jcal.70392",
+    "10.1002/jcal.70395",
     "10.1002/jcal.70396",
     "10.1002/jcal.70397",
     "10.1007/s11423-025-10549-z",
@@ -226,10 +227,12 @@
     "10.1016/j.compedu.2026.105804",
     "10.1016/j.compedu.2026.105805",
     "10.1016/j.compedu.2026.105806",
+    "10.1016/j.compedu.2026.105813",
     "10.1016/j.compedu.2026.105816",
     "10.1016/j.compedu.2026.105817",
     "10.1016/j.compedu.2026.105819",
     "10.1016/j.compedu.2026.105820",
+    "10.1016/j.compedu.2026.105821",
     "10.1016/j.iheduc.2025.101058",
     "10.1016/j.iheduc.2026.101077",
     "10.1016/j.iheduc.2026.101088",
@@ -271,6 +274,7 @@
     "10.1016/j.learninstruc.2026.102489",
     "10.1016/j.learninstruc.2026.102490",
     "10.1016/j.learninstruc.2026.102491",
+    "10.1016/j.learninstruc.2026.102492",
     "10.1016/j.learninstruc.2026.102494",
     "10.1016/j.learninstruc.2026.102496",
     "10.1016/j.learninstruc.2026.102497",
@@ -435,6 +439,7 @@
     "454fb7ad64a8ffbc84cbde4bdd211c5a363acb03",
     "45c1ab2f37cc53cf6f841b20e7ff1f28cc3a85fa",
     "460890277dc05ac9c9facb1eb1fc9a996bd25833",
+    "467e4ad4c2c8cb0c46b994050e0db7fd781cd468",
     "467fbee23d7a45e56b91e0a5d872e14e16b7fabe",
     "4736505beef0c5a6d992a182ea0ed59a5ef344e7",
     "4822d3f964edf7cfe11a6a1287806b214589cb0f",
@@ -480,6 +485,7 @@
     "6956331d875c0756b6809135b1771daa48a568f4",
     "696a5646cd47a57eec75b019b99f7b71ea59c50f",
     "698b3b7ab9248f028fa9f67eea7637a0fd0936a9",
+    "69925733cfcf442187206b6cb9482bc9a92156a5",
     "69fdc6d9f5999a58edfe2e4b13b4156033c27525",
     "6b338134fb4508ce4cc9a2a50a31c45fbafec22b",
     "6b42bd76f1092e60e3f45609dcf0af7a66afba9a",
@@ -528,6 +534,7 @@
     "87f7d214b9d5603be2b19d9054e1a91af39010c3",
     "883ae8d5b419b3bd23f032401e696e5c4c7d748b",
     "88c2041ea27a85d81b3dcf8b929bd77d5392f8aa",
+    "8a5c7333fd02a60cf88040263ad40197a62629dc",
     "8a7be9225f0a4f8ebb8f761b0648796acf18a911",
     "8b0119e11ece53dd0ea570c64a9ecdcdf6eb2843",
     "8c99ca6d91c53c29d777ecfc0c0ec094cb0b7e79",
@@ -670,6 +677,7 @@
     "f6f7bad8e9357d7f095860b82594c66066110467",
     "f754e0ceb462d5617756aecc5bad9d9308b14c3e",
     "f99a76c53b987d45aa120fc99f9644af6230db69",
+    "fa6ba47f0344db42d1dac9cdeb8954c77491c4dd",
     "fb99208c2190ef51da6de158818c6bf9740350e4",
     "ff994a2ab0e040b64b6cbc9f4f0e3940977d4b10"
   ],
@@ -4028,7 +4036,51 @@
       "date": "2026-12-01",
       "cited_by_count": 0,
       "abstract": ""
+    },
+    {
+      "_fp": "fa6ba47f0344db42d1dac9cdeb8954c77491c4dd",
+      "title": "Bridging Generative Artificial Intelligence Capability and Perceived Preferences: A Moderated Model of Knowledge Modelling and Learning Experience",
+      "doi": "10.1002/jcal.70395",
+      "url": "https://doi.org/10.1002/jcal.70395",
+      "authors": "Maher N. Itani, Jaskirat Singh Rai, Harnoor Kaur, Amanpreet Singh",
+      "venue": "JCAL",
+      "date": "2026-12-11",
+      "cited_by_count": 0,
+      "abstract": "Background Previous research has focused on generative artificial intelligence (GenAI) as a performance tool but has not fully accounted for the relationship between GenAI capabilities and students' perceived GenAI preference. Using expectancy‐value theory as a sensitising framework, this study examined how students' anticipated outcomes of using advanced technology relate to their academic perfor"
+    },
+    {
+      "_fp": "69925733cfcf442187206b6cb9482bc9a92156a5",
+      "title": "Tacit regulation in human-AI collaborative learning: How AI peer personas shape collaboration, performance, and safety",
+      "doi": "10.1016/j.compedu.2026.105813",
+      "url": "https://doi.org/10.1016/j.compedu.2026.105813",
+      "authors": "Lixiang Yan, Xibin Han, Yu Zhang, Samuel Greiff, Inge Molenaar et al.",
+      "venue": "C&E",
+      "date": "2026-12-01",
+      "cited_by_count": 3,
+      "abstract": "Effective collaborative learning relies on balancing socio-cognitive conflict, the friction that can stimulate conceptual development, with psychological safety, the trust required for interpersonal risk-taking. In this large-scale mixed-design experiment ( N = 905 ), we investigated whether AI peers embedded in collaborative triads without explicit disclosure of their artificial identity can shap"
+    },
+    {
+      "_fp": "467e4ad4c2c8cb0c46b994050e0db7fd781cd468",
+      "title": "Preservice Elementary Teachers’ AI Teaching Efficacy Following a Computational Thinking Module Incorporating AI Education",
+      "doi": "10.1016/j.compedu.2026.105821",
+      "url": "https://doi.org/10.1016/j.compedu.2026.105821",
+      "authors": "Erdoğan Kaya, Dai Gu, Ezgi Yesılyurt, Eter Mjavanadze, Hasan Deniz",
+      "venue": "C&E",
+      "date": "2026-12-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "8a5c7333fd02a60cf88040263ad40197a62629dc",
+      "title": "An integrated cognitive-affective spatial system for geometry",
+      "doi": "10.1016/j.learninstruc.2026.102492",
+      "url": "https://doi.org/10.1016/j.learninstruc.2026.102492",
+      "authors": "Kelsey E. Schenck, Mitchell J. Nathan",
+      "venue": "L&I",
+      "date": "2026-10-13",
+      "cited_by_count": 0,
+      "abstract": "Background Mathematical reasoning involves perceptual, motoric, and affective processes alongside cognitive processes. While research on embodied geometric reasoning has examined the influences of gestures and spatial abilities, the role of affective processes remains under-researched. Aims This study investigated how an affective process, spatial anxiety, alongside spatial ability, functions as a"
     }
   ],
-  "last_updated": "2026-12-11T16:02:41.860655+00:00"
+  "last_updated": "2026-12-12T15:20:00.741107+00:00"
 }
