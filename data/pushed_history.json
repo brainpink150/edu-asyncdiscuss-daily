@@ -177,6 +177,8 @@
     "10.1007/s11423-026-10764-2",
     "10.1007/s11423-026-10768-y",
     "10.1007/s11423-026-10769-x",
+    "10.1007/s11423-026-10771-3",
+    "10.1007/s11423-026-10775-z",
     "10.1016/j.compedu.2025.105472",
     "10.1016/j.compedu.2025.105485",
     "10.1016/j.compedu.2025.105492",
@@ -296,6 +298,7 @@
     "10.1080/08923647.2026.2747516",
     "10.1080/08923647.2026.2747519",
     "10.1080/08923647.2026.2756064",
+    "10.1080/08923647.2026.2763925",
     "10.1080/08923647.2026.2765034",
     "10.1111/bjet.70026",
     "10.1111/bjet.70028",
@@ -456,6 +459,7 @@
     "5023a95b6676d46ffb3279dbd31e120d46a35d5d",
     "50e122b7273e5c2eb815d425fbb7a42155f55f46",
     "50fb28bc30a0ce3542647a83a6a48cfa5cc95461",
+    "5195e2ca3c69b21aeb3f91f725fa4f1032d40317",
     "51b8a78fd795c0785d4c4b2795697387377a871d",
     "52ec5224c1cc1eaf9ad63842b408d2aca4cbf799",
     "54110010c6499695c8990be5b44602d53ce87cb8",
@@ -478,6 +482,7 @@
     "5e3d9a0c76a53c7f814fb0eee2392f80a4a843f5",
     "5f3bf891bfa19aec9b5f00559f514f876cb7db1f",
     "6052eaacd13024263f0baf1cfaaf986a75bb159f",
+    "6075a375abe3a018f847a8f2613e5df9a6a1f42b",
     "61d31f3d84d91184ff86d8c5fa166d0633adae42",
     "625c3145a11347a5d269dcaee0cb76464212ffa8",
     "63800de95abcaa13d9fc9f3d06a63f26ce047f2b",
@@ -499,6 +504,7 @@
     "6f7a0fffb9b307a13d69c72393b747c4aed9b6e4",
     "70788c81cb9319029164dd4071a8d8ff28b71092",
     "711e4dfcb9d911bc3488a0a748c9c4f494027d4f",
+    "714ed0e4052996cda001107f75856572dddafd7d",
     "716b0a1f1560f0874981d6c2ca6eaf3a77dcaf48",
     "71f25b1c68b606202ffd8997bfc0b342e7fa8e38",
     "73fba77dd7d54eaaf06af2fca9845b92af607bc5",
@@ -4080,7 +4086,40 @@
       "date": "2026-10-13",
       "cited_by_count": 0,
       "abstract": "Background Mathematical reasoning involves perceptual, motoric, and affective processes alongside cognitive processes. While research on embodied geometric reasoning has examined the influences of gestures and spatial abilities, the role of affective processes remains under-researched. Aims This study investigated how an affective process, spatial anxiety, alongside spatial ability, functions as a"
+    },
+    {
+      "_fp": "6075a375abe3a018f847a8f2613e5df9a6a1f42b",
+      "title": "Applying Quality Standards to Creative Disciplines: A Study in Online Dance Curriculum Design",
+      "doi": "10.1080/08923647.2026.2763925",
+      "url": "https://doi.org/10.1080/08923647.2026.2763925",
+      "authors": "Amanda Chesnut",
+      "venue": "AJDE",
+      "date": "2026-12-11",
+      "cited_by_count": 0,
+      "abstract": "While the rapid increase in technological advancements made the proliferation of online education inevitable, 2020 made the rise of online learning mandatory across all fields of academia and rapidly sped up advancements in virtual learning platforms. As online learning became progressively commonplace, certifications and quality assurance protocols emerged to ensure the level of instruction was m"
+    },
+    {
+      "_fp": "5195e2ca3c69b21aeb3f91f725fa4f1032d40317",
+      "title": "Scaffolding epistemic agency in AI-supported learning: a mixed-methods study of behavioural agency types in programming dialogue",
+      "doi": "10.1007/s11423-026-10775-z",
+      "url": "https://doi.org/10.1007/s11423-026-10775-z",
+      "authors": "Feng-Hsu Wang",
+      "venue": "ETR&D",
+      "date": "2026-12-11",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "714ed0e4052996cda001107f75856572dddafd7d",
+      "title": "Influencing factors of university students GenAI usage: an empirical analysis based on fsQCA",
+      "doi": "10.1007/s11423-026-10771-3",
+      "url": "https://doi.org/10.1007/s11423-026-10771-3",
+      "authors": "Chongrong Huang, Chao Xue, Yifan Sun, Yang Cai",
+      "venue": "ETR&D",
+      "date": "2026-12-11",
+      "cited_by_count": 0,
+      "abstract": ""
     }
   ],
-  "last_updated": "2026-12-12T15:20:00.741107+00:00"
+  "last_updated": "2026-12-13T14:06:39.353712+00:00"
 }
