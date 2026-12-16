@@ -1,6 +1,73 @@
 # 配额 + 去重改造说明
 
-> 最后更新：2026-09-29（第三版：主题分组轮换 + 修复 429 限流与 Crossref 死代码）
+> 最后更新：2026-12-16（第四版：检索式全面替换为 A–E 五块布尔式，新增跨块 AND 交叉层）
+> 历史章节（零、零之二、一~七）记录前三次改造的实测与复盘，配置以「零之三」为准。
+
+---
+
+## 零之三、检索式全面替换（2026-12-16，当前生效）
+
+### 来源与目标
+用户提供 A–E 五块布尔检索式（同伴反馈与人智协同方向），要求**全面替换**原先 7 组教育技术大类轮换。
+D（脚本／角色）、E（情境／方法）标注「收窄时用」，实现为交叉层的第二层 AND。
+
+### 语法转换：布尔式 → OpenAlex（实测确认）
+| 布尔式写法 | OpenAlex 写法 | 说明 |
+|---|---|---|
+| `"generative AI" OR "LLM*" OR …` | `generative AI\|LLM\|…` | 引号 / 通配符 / `OR` 都不认；`\|` 做组内 OR，OpenAlex 自带词干化 |
+| 块内 OR | `title_and_abstract.search:a\|b\|c` | 走 `filter`，不是 `search` 参数 |
+| **跨块 AND** | 多个 `.search` filter 用**逗号**连接 | `filter` 里逗号即 AND，可真实还原 A∩B∩C |
+| `search` 参数空格 | ❌ 不是 AND | 实测 82008 条，实为 OR／模糊匹配，不能用于交叉检索 |
+
+> `OR` 词表超过约 20 词会让 OpenAlex 超时，故每块 ≤13 词、不拼单一大 query。
+
+### 五个检索块（命中量：365 天 / 10 本顶刊，2026-12-16 实测）
+| 块 | 含义 | 词数 | 命中 |
+|---|---|---|---|
+| A | 智能体同伴（generative AI / LLM / chatbot / AI agent / virtual peer / pedagogical agent…） | 13 | 536 |
+| B | 反馈（peer feedback / peer assessment / feedback / dialogue / discourse） | 6 | 516 |
+| C | 知识建构（knowledge building / co-construction / argumentation / dialogic…） | 9 | 433 |
+| D | 脚本／角色（收窄） | 7 | 579 |
+| E1 | 情境：高教／编程（收窄） | 6 | 604 |
+| E2 | 方法：话语分析／滞后序列／ENA／眼动（收窄） | 6 | 314 |
+
+### 每日两层轮换
+- **交叉层**（`CROSS_GROUPS`，730 天窗口）：按日期轮换取 **3 组，每组 1 篇**。
+  7 个组合实测命中（730 天）：`A∩B` 160、`A∩C` 64、`B∩C` 69、`A∩B∩C` 28、
+  `A∩C∩D` 25、`B∩C∩E2` 24、`A∩B∩E1` 64。
+- **常规层**（`BLOCK_GROUPS`，365 天窗口）：A/B/C 单块 OR，补足剩余 2 篇。
+- 请求数仍为 5 个（每组 `per_page=200, max_pages=1`），组间隔 8 秒不变，未加剧 429。
+
+> 常规层 `per_page` 从 100 提到 200 是必要的：历史已推 350 篇时，单块按日期倒序取最新 100 条
+> **全部已推过**（`标准化 100 → 历史过滤后 0`）；改 200 后为 `200 → 103`、`112 → 63`。
+
+### 上线前本地实测（2026-12-16）
+```
+今日主题轮换（交叉 3 + 常规 2）: 三块核心交叉 › AI×建构×角色收窄 › 反馈×建构×方法收窄 › 反馈 › 知识建构
+[en] 标准化 31/38/25/200/112 → 历史过滤后 15/22/16/103/63
+主题轮换抓取完成：5 / 5 篇     最终筛选：外文 5 + 中文 0 = 5（补位 0）
+```
+选中文献抽样（真实 DOI 见 `archive/`）：
+1. *When machines join the moral circle: The persona effect of generative AI agents in collaborative reasoning*（BJET）
+2. *Scripted interventions versus reciprocal teaching… pedagogical and teachable agents*（L&I）
+3. *Students' interaction patterns of online dialogic peer feedback… Epistemic network analysis*（IHE）
+4. *Using hybrid intelligence to enhance peer feedback for promoting teacher reflection*（BJET）
+
+### 改动文件
+`main.py`（SEARCH_BLOCKS / CROSS_GROUPS / BLOCK_GROUPS + 轮换主流程 + 参数透传）、
+`src/fetchers/openalex.py`（`fetch_recent_papers` 新增 `search_filters`）、
+`.github/workflows/daily-papers.yml`（新增 `cross_per_day` / `cross_lookback_days`）、本文档。
+
+### 可调参数
+| 环境变量 / Actions input | 默认值 | 作用 |
+|---|---|---|
+| `CROSS_PER_DAY` | `3` | 每天交叉层篇数（设 `0` = 全部常规层，设 `5` = 全部交叉层） |
+| `CROSS_LOOKBACK_DAYS` | `730` | 交叉层窗口 |
+| `LOOKBACK_DAYS` | `365` | 常规层窗口 |
+| `GROUP_INTERVAL` | `8` | 组间隔秒数（Actions 共享 IP 上防 429） |
+
+> 想恢复旧版广度扫描：在 `main.py` 把 `BLOCK_GROUPS` 换回原 7 组、`CROSS_PER_DAY=0`。
+> 旧 7 组词表已不在代码中，但本文件「零之二」章节保留了各组关键词与实测命中量。
 
 ---
 
@@ -71,17 +138,19 @@
 
 ---
 
-## 一、当前生效配置（2026-09-16 起）
+## 一、生效配置（历史版，2026-09-16 起；当前以「零之三」为准）
 
 | 环境变量 | 默认值 | 说明 |
 |----------|--------|------|
-| `LOOKBACK_DAYS` | `365` | 回溯窗口。365 天 + 宽关键词实测 445 条候选 |
+| `LOOKBACK_DAYS` | `365` | 常规层回溯窗口（旧版为全局窗口） |
 | `EN_QUOTA` | `5` | 外文篇数 |
 | `ZH_QUOTA` | `0` | 中文篇数。**默认关闭，见第三节实测结论** |
 | `CLASSIC_FALLBACK` | `3` | 候选池耗尽时，改推几篇「经典高引回顾」（0 = 关闭，静默不发） |
 | `PER_PAGE` | `200` | OpenAlex 单页条数（硬上限 200），配合 cursor 分页最多拉 5 页 |
+| `GROUP_INTERVAL` | `8` | 组间请求间隔秒数（2026-09-29 加入） |
 
-推送节奏：**每天 5 篇，实测候选池 415 篇 → 可连续推 83 天**。
+> 「每天 5 篇，实测候选池 415 篇 → 可连续推 83 天」是**旧版宽关键词**下的数据，
+> 2026-12-16 换成 A–E 检索式后不再适用；新配置供给见「零之三」。
 
 ---
 
@@ -195,10 +264,13 @@ CLASSIC_FALLBACK = int(os.getenv("CLASSIC_FALLBACK", "3"))
 
 推到 GitHub 后，去 Actions 页面手动触发 `workflow_dispatch`，**重点看**：
 
-1. `[en] 标准化 445 → 历史过滤后 410`（第二个数字应为总数减已推数）
-2. `最终筛选：外文 5 + 中文 0 = 5`
-3. 推送后仓库根目录的 `data/pushed_history.json` 条数增加
-4. 最后一步有 `chore: 更新推送历史 (...)` 的 commit
+1. `今日主题轮换（交叉 3 + 常规 2）: …` —— 确认两层结构生效
+2. 5 行 `[en] 标准化 X → 历史过滤后 Y`，且 Y 不都为 0（交叉层约 15–25，常规层约 60–105）
+3. `主题轮换抓取完成：5 / 5 篇` 与 `最终筛选：外文 5 + 中文 0 = 5（补位 0）`
+4. 推送后仓库根目录的 `data/pushed_history.json` 条数增加
+5. 最后一步有 `chore: 更新推送历史 (...)` 的 commit
+
+> 若交叉层连续出现 429，先调大 `GROUP_INTERVAL`；退避重试（5/10/15 秒）已内置。
 
 ---
 
