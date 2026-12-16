@@ -46,126 +46,120 @@ ZH_QUOTA = int(os.getenv("ZH_QUOTA", "0"))
 TOTAL_TARGET = EN_QUOTA + ZH_QUOTA
 
 # ============================================================================
-# 主题分组（2026-09-29 扩充）
+# 检索块与主题分组（2026-12-16 全面替换为毕业论文检索式）
 #
-# 背景 1：2026-09-16 实测，原「异步讨论」窄主题在 10 本顶刊 60 天窗口只有 27 条
-#         候选，每天 5 篇 6 天推完断流。故窗口放宽到 365 天、主题放宽到教育技术学大类。
+# 来源：用户提供的 A-E 五块布尔检索式（同伴反馈与人智协同方向）。
 #
-# 背景 2：2026-09-28 实测，**OpenAlex 的 search 参数里 OR 关键词超过约 20 个会
-#         超时**（32 词查询 34 秒后失败）。所以不能把所有关键词拼成一个大 query，
-#         改为分组检索 + 本地合并。每组词数控制在 10 个以内。
+# OpenAlex 语法转换（2026-12-16 实测确认）：
+#   - 布尔式里的引号、"OR"、* 通配符 OpenAlex 都不认。统一转成 `|` 分隔词表
+#     （OpenAlex 自带词干化，通配符无必要且会被当字面量）。
+#   - 块内 OR  -> `title_and_abstract.search:a|b|c`
+#   - 跨块 AND -> 多个 .search filter 用逗号连接（filter 里逗号即 AND）
+#   - 注意：`search` 参数里的空格**不是** AND（实测 82008 条，实为 OR/模糊），
+#     不能用它做交叉检索；OR 词表超过约 20 个词还会让 OpenAlex 超时。
+#     因此每块控制在 13 词以内，且不拼单一大 query。
 #
-# 每日策略：7 个组里按日期轮换选 5 组、每组取 1 篇，保证每天推送覆盖不同方向，
-#           7 天一个完整周期（每组 5 次）。
+# 层级（用户 2026-12-16 确认「全面替换 + D/E 作第二层 AND」）：
+#   - 交叉层 CROSS_GROUPS：730 天窗口，跨块 AND，每天优先取 CROSS_PER_DAY 篇。
+#     D（脚本角色）/ E1（情境）/ E2（方法）只在交叉层作收窄，不单独成组。
+#   - 常规层 BLOCK_GROUPS：365 天窗口，单块 OR，补足剩余名额。
+#   原 7 组教育技术大类轮换（core/ai/teacher/collab/method/tech/affect）停用。
 #
-# 各组命中量为 2026-09-28 实测（365 天窗口 / 10 本教育技术顶刊）。
+# 命中量均为 2026-12-16 实测（10 本教育技术顶刊；交叉层 730 天、单块 365 天）。
 # ============================================================================
-TOPIC_GROUPS = [
-    {
-        "key": "core",
-        "label": "教育技术核心",
-        "hits": 456,
+SEARCH_BLOCKS = {
+    "A": {
+        "label": "智能体同伴",
+        "hits": 536,
         "keywords": [
-            "online learning",
-            "blended learning",
-            "learning analytics",
-            "educational technology",
-            "MOOC",
-            "online discussion",
-            "asynchronous discussion",
-            "computer-supported collaborative learning",
-            "self-regulated learning",
-            "flipped classroom",
+            "generative AI", "large language model", "LLM", "ChatGPT",
+            "chatbot", "conversational agent", "AI agent", "agentic AI",
+            "multi-agent", "virtual peer", "AI peer", "teachable agent",
+            "pedagogical agent",
         ],
     },
-    {
-        "key": "ai",
-        "label": "AI 教育应用",
-        "hits": 299,
+    "B": {
+        "label": "反馈",
+        "hits": 516,
         "keywords": [
-            "generative AI education",
-            "AI literacy",
-            "intelligent tutoring system",
-            "conversational agent",
-            "ChatGPT education",
-            "large language model education",
-            "human-AI collaboration",
-            "AI agent",
+            "peer feedback", "peer assessment", "peer evaluation",
+            "feedback", "dialogue", "discourse",
         ],
     },
-    {
-        "key": "teacher",
-        "label": "教师·师范教育",
-        "hits": 307,
+    "C": {
+        "label": "知识建构",
+        "hits": 433,
         "keywords": [
-            "teacher education",
-            "pre-service teacher",
-            "preservice teacher",
-            "teacher professional development",
-            "TPACK",
-            "teacher competence",
-            "teacher training",
+            "knowledge building", "knowledge construction",
+            "collaborative knowledge", "co-construction", "co-construct",
+            "argumentation", "exploratory talk", "transactive", "dialogic",
         ],
     },
-    {
-        "key": "collab",
-        "label": "协作与认知",
-        "hits": 327,
+    "D": {
+        "label": "脚本／角色（收窄）",
+        "hits": 579,
         "keywords": [
-            "collaborative learning",
-            "knowledge building",
-            "argumentation",
-            "social presence",
-            "cognitive presence",
-            "community of inquiry",
-            "peer feedback",
+            "script", "role assignment", "role script", "role",
+            "division of labor", "scaffold", "prompt",
         ],
     },
-    {
-        "key": "method",
-        "label": "学习科学教法",
-        "hits": 334,
+    "E1": {
+        "label": "情境（收窄）",
+        "hits": 604,
         "keywords": [
-            "metacognition",
-            "formative assessment",
-            "gamification",
-            "problem-based learning",
-            "project-based learning",
-            "inquiry-based learning",
-            "scaffolding",
+            "higher education", "undergraduate", "college student",
+            "programming education", "Python", "computer science education",
         ],
     },
-    {
-        "key": "tech",
-        "label": "技术学习形态",
-        "hits": 341,
+    "E2": {
+        "label": "方法（收窄）",
+        "hits": 314,
         "keywords": [
-            "mobile learning",
-            "virtual reality",
-            "augmented reality",
-            "adaptive learning",
-            "personalized learning",
-            "microlearning",
-            "immersive learning",
+            "lag sequential", "epistemic network", "discourse analysis",
+            "near transfer", "eye tracking", "EEG",
         ],
     },
-    {
-        "key": "affect",
-        "label": "动机与情感",
-        "hits": 493,
-        "keywords": [
-            "motivation",
-            "engagement",
-            "self-efficacy",
-            "learning anxiety",
-            "academic emotion",
-            "student satisfaction",
-        ],
-    },
+}
+
+
+def _block_query(key: str) -> str:
+    """把单块词表转成 OpenAlex 的 OR 语法。"""
+    return "|".join(SEARCH_BLOCKS[key]["keywords"])
+
+
+# 交叉层：多个 .search filter 叠 AND（逗号），730 天窗口
+CROSS_GROUPS = [
+    {"key": "A∩B", "label": "AI同伴×反馈", "blocks": ["A", "B"], "hits": 160},
+    {"key": "A∩C", "label": "AI同伴×知识建构", "blocks": ["A", "C"], "hits": 64},
+    {"key": "B∩C", "label": "反馈×知识建构", "blocks": ["B", "C"], "hits": 69},
+    {"key": "A∩B∩C", "label": "三块核心交叉", "blocks": ["A", "B", "C"], "hits": 28},
+    {"key": "A∩C∩D", "label": "AI×建构×角色收窄", "blocks": ["A", "C", "D"], "hits": 25},
+    {"key": "B∩C∩E2", "label": "反馈×建构×方法收窄", "blocks": ["B", "C", "E2"], "hits": 24},
+    {"key": "A∩B∩E1", "label": "AI×反馈×情境收窄", "blocks": ["A", "B", "E1"], "hits": 64},
 ]
 
-# 向后兼容：旧代码里引用 EN_QUERY 的地方（Crossref 兜底等）用核心组关键词
-EN_QUERY = "|".join(TOPIC_GROUPS[0]["keywords"])
+# 常规层：单块 OR，365 天窗口
+BLOCK_GROUPS = [
+    {"key": "A", "label": "智能体同伴", "blocks": ["A"], "hits": 536},
+    {"key": "B", "label": "反馈", "blocks": ["B"], "hits": 516},
+    {"key": "C", "label": "知识建构", "blocks": ["C"], "hits": 433},
+]
+
+# 每天交叉层取几篇（其余名额由常规层补足，总数仍为 TOTAL_TARGET）
+CROSS_PER_DAY = int(os.getenv("CROSS_PER_DAY", "3"))
+# 交叉层窗口：交叉结果稀少且都高对口，放宽到 2 年；常规层仍用 lookback_days
+CROSS_LOOKBACK_DAYS = int(os.getenv("CROSS_LOOKBACK_DAYS", "730"))
+
+# 向后兼容：TOPIC_GROUPS / EN_QUERY 供 Crossref 兜底等旧引用使用。
+# 全面替换后指向新的常规层块，原教育技术大类 7 组已停用。
+TOPIC_GROUPS = [
+    {
+        "key": b["key"], "label": b["label"], "hits": b["hits"],
+        "keywords": SEARCH_BLOCKS[b["blocks"][0]]["keywords"],
+    }
+    for b in BLOCK_GROUPS
+]
+EN_QUERY = _block_query("A")
 
 ZH_QUERY = "|".join([
     "异步讨论",
@@ -209,9 +203,12 @@ def _try_fetch(
     rank_keywords: list = None,
     per_page: int = None,
     max_pages: int = None,
+    search_filters: list = None,
 ) -> tuple[list, list]:
     """
     单次抓取尝试：OpenAlex → Crossref → 标准化 → 历史过滤 → 排序。
+
+    search_filters: 交叉层专用，多个 OR 词表叠成跨块 AND（见 openalex.py）。
 
     返回 (selected, pool)：
     - selected: 已截取的 top 配额
@@ -229,6 +226,7 @@ def _try_fetch(
         mailto=contact_email,
         query=query,
         max_pages=max_pages or 5,
+        search_filters=search_filters,
     )
     source = "openalex"
 
@@ -300,6 +298,7 @@ def _fetch_for_language(
     rank_keywords: list = None,
     per_page: int = None,
     max_pages: int = None,
+    search_filters: list = None,
 ) -> tuple[list, list]:
     """
     带兜底策略的单语种抓取。
@@ -311,6 +310,7 @@ def _fetch_for_language(
     selected, pool = _try_fetch(
         issns, lookback_days, quota, language, contact_email, pushed_set, query,
         rank_keywords=rank_keywords, per_page=per_page, max_pages=max_pages,
+        search_filters=search_filters,
     )
 
     if len(selected) < quota and fallback_query:
@@ -359,38 +359,52 @@ def run_pipeline(lookback_days: int = None) -> dict:
     pushed_set = history.get_pushed_set(hist)
     logger.info(f"历史已记录 {len(pushed_set)} 条论文标识")
 
-    # 2. 按主题分组轮换抓取（每组 1 篇，保证每天覆盖不同方向）
+    # 2. 交叉层 + 常规层按日期轮换（每组 1 篇）
     en_issns = [j["issn"] for j in INTERNATIONAL_JOURNALS]
     zh_issns = [j["issn"] for j in DOMESTIC_JOURNALS]
 
-    # 7 个组按日期轮换取 5 组：7 天一个完整周期，每组每周期出现 5 次
     day_index = datetime.now().toordinal()
-    start = day_index % len(TOPIC_GROUPS)
-    today_groups = [
-        TOPIC_GROUPS[(start + i) % len(TOPIC_GROUPS)] for i in range(TOTAL_TARGET)
+    c_start = day_index % len(CROSS_GROUPS)
+    b_start = day_index % len(BLOCK_GROUPS)
+    cross_today = [
+        CROSS_GROUPS[(c_start + i) % len(CROSS_GROUPS)]
+        for i in range(min(CROSS_PER_DAY, TOTAL_TARGET))
     ]
+    block_need = TOTAL_TARGET - len(cross_today)
+    block_today = [
+        BLOCK_GROUPS[(b_start + i) % len(BLOCK_GROUPS)]
+        for i in range(block_need)
+    ]
+    today_groups = (
+        [dict(g, layer="cross", window=CROSS_LOOKBACK_DAYS) for g in cross_today]
+        + [dict(g, layer="block", window=lookback_days) for g in block_today]
+    )
     logger.info(
-        f"今日主题轮换（第 {day_index} 天，起点 {start}）: "
-        + " › ".join(g["label"] for g in today_groups)
+        f"今日主题轮换（第 {day_index} 天，交叉 {len(cross_today)} + 常规 {len(block_today)}）: "
+        + " › ".join(f'{g["label"]}[{g["key"]}]' for g in today_groups)
     )
 
     en_selected: list = []
     en_pool: list = []
     for g in today_groups:
+        rank_kw = [k for b in g["blocks"] for k in SEARCH_BLOCKS[b]["keywords"]]
+        # 两层统一走 .search filter：多块 = 跨块 AND（交叉层），
+        # 单块 = 块内 OR（常规层）。`search` 参数空格不是 AND，不能用。
+        # query 仅用于 Crossref 兜底（Crossref 无 AND filter 语义）。
         sel, pool = _fetch_for_language(
             en_issns,
-            lookback_days,
+            g["window"],
             1,  # 每组取 1 篇
             "en",
             contact_email,
             pushed_set,
-            "|".join(g["keywords"]),
-            rank_keywords=g["keywords"],
-            # 每组只要 1 篇，不必拉满：单页 100 条、只取 1 页。
-            # 实测 5 组 × 5 页 = 25 个请求会打爆 OpenAlex 限流（429），
-            # 降到 5 组 × 1 页 = 5 个请求后与改造前持平。
-            per_page=100,
+            "|".join(rank_kw),
+            rank_keywords=rank_kw,
+            # 单页拉到 OpenAlex 上限 200：常规层命中 400+ 条，
+            # 只取 100 条时按日期倒序拿回的全是已推过的（历史 350 条）。
+            per_page=200,
             max_pages=1,
+            search_filters=[_block_query(b) for b in g["blocks"]],
         )
         if sel:
             en_selected = _merge_unique(en_selected, sel[:1])
