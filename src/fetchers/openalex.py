@@ -63,6 +63,7 @@ def fetch_recent_papers(
     mailto: Optional[str] = None,
     query: Optional[str] = None,
     max_pages: int = 5,
+    search_filters: Optional[List[str]] = None,
 ) -> List[Dict]:
     """
     在指定期刊集合中，检索最近 lookback_days 天内、
@@ -74,6 +75,16 @@ def fetch_recent_papers(
     Args:
         query: 覆盖默认 KEYWORDS 的自定义查询；默认用 OpenAlex OR 语法 "a|b|c"。
         max_pages: 最多翻几页；OpenAlex 单页上限 200 条，5 页即最多 1000 条。
+        search_filters: 跨块 AND 检索用的词表列表。每项是一个 OR 词表
+            （"a|b|c"），会被转成 `title_and_abstract.search:a|b|c` 追加到
+            filter；OpenAlex filter 里逗号即 AND，因此多个块 = 交叉检索。
+            提供此项时不再使用 `search` 参数（两者语义不同，不能混用）。
+
+    语法实测（2026-12-16，10 本顶刊 / 730 天）：
+        .search filter 内 `|` = OR，逗号分隔多个 .search = AND。
+        A∩B 160 条 / A∩C 64 条 / B∩C 69 条 / A∩B∩C 28 条。
+        注意 `search` 参数里的空格不是 AND（实测 82008 条，实为 OR/模糊），
+        不能用它做交叉检索。
 
     返回 OpenAlex work 的原始 JSON 列表。
     """
@@ -95,18 +106,27 @@ def fetch_recent_papers(
     total_count = None
 
     for page in range(max_pages):
+        filter_str = (
+            f"primary_location.source.issn:{issn_filter},"
+            f"from_publication_date:{from_date.isoformat()},"
+            "type:article|review"
+        )
+        if search_filters:
+            # 跨块 AND：每个块一个 title_and_abstract.search，逗号即 AND。
+            # 块内 `|` 做 OR。实测该语法可还原布尔检索式。
+            filter_str += "".join(
+                f",title_and_abstract.search:{blk}" for blk in search_filters if blk
+            )
+
         params = {
-            "filter": (
-                f"primary_location.source.issn:{issn_filter},"
-                f"from_publication_date:{from_date.isoformat()},"
-                "type:article|review"
-            ),
-            "search": search_query,
+            "filter": filter_str,
             "sort": "publication_date:desc",
             "per_page": page_size,
             "cursor": cursor,
             "mailto": mailto,
         }
+        if not search_filters:
+            params["search"] = search_query
 
         url = f"{OPENALEX_BASE}?{urlencode(params)}"
 
