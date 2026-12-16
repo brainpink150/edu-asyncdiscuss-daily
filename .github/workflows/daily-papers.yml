@@ -8,9 +8,17 @@ on:
   workflow_dispatch:
     inputs:
       lookback_days:
-        description: "回溯天数（365 = 实测 408 条候选，避免断流）"
+        description: "常规层回溯天数（单块 OR 检索，365 天约 400+ 条候选）"
         required: false
         default: "365"
+      cross_per_day:
+        description: "每天由交叉层（跨块 AND）推送几篇，其余由常规层补足"
+        required: false
+        default: "3"
+      cross_lookback_days:
+        description: "交叉层回溯天数（交叉结果稀少，放宽到 730 天）"
+        required: false
+        default: "730"
       en_quota:
         description: "外文期刊推送条数"
         required: false
@@ -67,6 +75,8 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           # ====== 检索参数 ======
           LOOKBACK_DAYS: ${{ github.event.inputs.lookback_days || '365' }}
+          CROSS_PER_DAY: ${{ github.event.inputs.cross_per_day || '3' }}
+          CROSS_LOOKBACK_DAYS: ${{ github.event.inputs.cross_lookback_days || '730' }}
           EN_QUOTA: ${{ github.event.inputs.en_quota || '5' }}
           ZH_QUOTA: ${{ github.event.inputs.zh_quota || '0' }}
           CLASSIC_FALLBACK: ${{ github.event.inputs.classic_fallback || '3' }}
