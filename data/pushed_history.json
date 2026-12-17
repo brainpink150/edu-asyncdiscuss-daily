@@ -259,7 +259,9 @@
     "10.1016/j.iheduc.2026.101124",
     "10.1016/j.iheduc.2026.101125",
     "10.1016/j.learninstruc.2024.102057",
+    "10.1016/j.learninstruc.2025.102088",
     "10.1016/j.learninstruc.2026.102373",
+    "10.1016/j.learninstruc.2026.102381",
     "10.1016/j.learninstruc.2026.102404",
     "10.1016/j.learninstruc.2026.102421",
     "10.1016/j.learninstruc.2026.102437",
@@ -312,6 +314,8 @@
     "10.1080/08923647.2026.2756064",
     "10.1080/08923647.2026.2763925",
     "10.1080/08923647.2026.2765034",
+    "10.1111/bjet.13569",
+    "10.1111/bjet.70010",
     "10.1111/bjet.70026",
     "10.1111/bjet.70028",
     "10.1111/bjet.70029",
@@ -340,6 +344,7 @@
     "10.1111/bjet.70103",
     "10.1111/bjet.70104",
     "10.1111/jcal.70153",
+    "10.30191/ets.202604_29(2).sp02",
     "10.30191/ets.202610_29(4).pp01",
     "10.30191/ets.202610_29(4).rp01",
     "10.30191/ets.202610_29(4).rp03",
@@ -414,6 +419,7 @@
     "252894fcb87c84d4c0b3686f896e089d63ea1949",
     "25fd0868128bdf7f0985b8a81bbcfbde33c8d7a9",
     "272033fa78a084b4809e4c21417058ae4f43ef7d",
+    "27b1fbef16a3254cfc892f21ada316f443ee2756",
     "293372c3a68890718dfa76fbe208927b344b9ae3",
     "298c0eadd8532020f18ad2e39b492789a016db86",
     "2b9627ce08b0560683b87fc0f3a1903f1e68c22d",
@@ -493,6 +499,7 @@
     "59c419670115f3bef6bbc26ac1f96aefb44f2f5f",
     "5a638e8e07495b1d0ca4a10131a25448b7201178",
     "5add687fae620435bffc0685b4953ff774ddd388",
+    "5b0354482ac809701867e27c473683db0dea2d07",
     "5b117a9bf88935b3ece4334bb691f41d78e3a902",
     "5dbe3b387164d911d28edd934d4701bcce85424c",
     "5e083eb7babc3244e5f418980441137bb91ce22f",
@@ -547,6 +554,7 @@
     "7dbb41c86314704bc3c2c3187cf282a644fd0c4b",
     "7e89f8ee0b14250ff514f73b96e3a1d3626531cd",
     "7ebc105bcc3ecb781e335ed291d0b0816f0d4d5c",
+    "7f0d612ecdb04357e4ce5de6ca123d9b5b895ece",
     "7f42b59b5250cc69bf2a9e0ae0a55db1ba536082",
     "7fc5d4399ca18ee0843ca61317776183bbbdc840",
     "7ff3b2f42bdc8060aa2c3f49efd1a3eaa03d0f2c",
@@ -684,6 +692,7 @@
     "e268e494dacbed83405b80f67ee05783cbc48cab",
     "e27b02417e33e3d928682924154084b642dee95d",
     "e283f258faeb2e75d3fc68844f577ec66b4885d3",
+    "e58dc06335d2cdc163bf75097a93de58d7c42bf8",
     "e5b2d71af97f22de875a5a052f3a90dc22eb7803",
     "e5e4f69baf1ae5c2e063d0c087cd00a3a2d786fc",
     "e71818a476ea8ee4dabee86a79b2e5408829ddce",
@@ -711,6 +720,7 @@
     "f99a76c53b987d45aa120fc99f9644af6230db69",
     "fa6ba47f0344db42d1dac9cdeb8954c77491c4dd",
     "fb99208c2190ef51da6de158818c6bf9740350e4",
+    "feaba97ea0e0c6393bad1e0383018133eb133368",
     "ff994a2ab0e040b64b6cbc9f4f0e3940977d4b10"
   ],
   "papers": [
@@ -4288,7 +4298,62 @@
       "date": "2026-03-16",
       "cited_by_count": 10,
       "abstract": "Increasingly ubiquitous access to Generative Artificial Intelligence (GenAI) presents many challenges, but also opportunities. The fundamental capacity of GenAI to mimic and augment human cognitive functioning, sets it aside from the myriad of previous technological ‘cognitive tool’ innovations that have been promoted as supporting human thinking, problem solving and knowledge construction. Indeed"
+    },
+    {
+      "_fp": "feaba97ea0e0c6393bad1e0383018133eb133368",
+      "title": "The role of generative AI in collaborative problem‐solving of authentic challenges",
+      "doi": "10.1111/bjet.70010",
+      "url": "https://doi.org/10.1111/bjet.70010",
+      "authors": "Nancy Wai Ying Law, Nan Wang, Ming Ma, Zhichun Liu, Leon Lei et al.",
+      "venue": "BJET",
+      "date": "2025-08-29",
+      "cited_by_count": 36,
+      "abstract": "This study investigates undergraduate and postgraduate teamwork in a four‐week ‘Generative AI for Social Good’ hackathon, focusing on how students use GAI tools in authentic problem‐solving within their learning ecology. It examines the factors that foster productive collaboration and explores evidence of AI extending human cognition beyond mere tool use. Data sources included pre‐ and post‐survey"
+    },
+    {
+      "_fp": "e58dc06335d2cdc163bf75097a93de58d7c42bf8",
+      "title": "Differences between low and high achievers in whole-classroom dialogue participation quality",
+      "doi": "10.1016/j.learninstruc.2025.102088",
+      "url": "https://doi.org/10.1016/j.learninstruc.2025.102088",
+      "authors": "Edith Bouton, Dina Yosef, Christa S. C. Asterhan",
+      "venue": "L&I",
+      "date": "2025-01-27",
+      "cited_by_count": 24,
+      "abstract": "Background Academically productive dialogue activities in classrooms aspire to be inclusive, such that students of all capabilities participate meaningfully and equally in discussions. Aim We empirically examine the extent to which this aspiration is achieved regarding students of different prior achievement levels. Sample Low- ( N = 33), mid- ( N = 90), and high-achieving ( N = 22) upper elementa"
+    },
+    {
+      "_fp": "27b1fbef16a3254cfc892f21ada316f443ee2756",
+      "title": "Applying social cognition to feedback chatbots: Enhancing trustworthiness through politeness",
+      "doi": "10.1111/bjet.13569",
+      "url": "https://doi.org/10.1111/bjet.13569",
+      "authors": "Benjamin Brummernhenrich, Christian L. Paulus, Regina Jucks",
+      "venue": "BJET",
+      "date": "2025-02-06",
+      "cited_by_count": 43,
+      "abstract": "Generative AI systems like chatbots are increasingly being introduced into learning, teaching and assessment scenarios at universities. While previous research suggests that users treat chatbots like humans, computer systems are still often perceived as less trustworthy, potentially impairing their usefulness in learning contexts. How are processes of social cognition applied to chatbots compared "
+    },
+    {
+      "_fp": "7f0d612ecdb04357e4ce5de6ca123d9b5b895ece",
+      "title": "Investigating preservice teachers’ emotions and dialogic teaching practices in simulation-based learning with artificial intelligence-powered virtual student agents",
+      "doi": "10.1016/j.learninstruc.2026.102381",
+      "url": "https://doi.org/10.1016/j.learninstruc.2026.102381",
+      "authors": "Chih‐Pu Dai, Fengfeng Ke, Nuodi Zhang, Alex James Barrett, Luke West et al.",
+      "venue": "L&I",
+      "date": "2026-04-22",
+      "cited_by_count": 5,
+      "abstract": "Structured Abstract Background Preparing preservice teachers to foster students' critical thinking through productive and constructive teaching practices is a central goal in teacher education, yet difficult to accomplish in clinical settings. Virtual reality (VR) simulations, featuring artificial intelligence (AI)-powered student agents, offer a promising avenue for developing and rehearsing core"
+    },
+    {
+      "_fp": "5b0354482ac809701867e27c473683db0dea2d07",
+      "title": "Multi-agent automated item generation based on large language models",
+      "doi": "10.30191/ets.202604_29(2).sp02",
+      "url": "https://doi.org/10.30191/ets.202604_29(2).sp02",
+      "authors": "Hanya Li and Qinhua Zheng Yishen Song, Hanya Li, Qinhua Zheng",
+      "venue": "ET&S",
+      "date": "2026-04-01",
+      "cited_by_count": 2,
+      "abstract": "Automated item generation (AIG) is a promising technology in educational assessments. The advent of large language models (LLMs) has further propelled AIG’s development, expanding the form and content of generated items. However, existing research has predominantly concentrated on question generation, neglecting critical processes such as pilot testing, item analysis, and revision, which are integ"
     }
   ],
-  "last_updated": "2026-12-16T15:31:03.730601+00:00"
+  "last_updated": "2026-12-17T06:51:36.033054+00:00"
 }
