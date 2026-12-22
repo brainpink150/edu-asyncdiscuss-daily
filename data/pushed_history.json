@@ -23,6 +23,7 @@
     "10.1002/jcal.70302",
     "10.1002/jcal.70305",
     "10.1002/jcal.70306",
+    "10.1002/jcal.70307",
     "10.1002/jcal.70308",
     "10.1002/jcal.70310",
     "10.1002/jcal.70311",
@@ -102,6 +103,7 @@
     "10.1002/jcal.70396",
     "10.1002/jcal.70397",
     "10.1002/jcal.70400",
+    "10.1007/s11423-025-10474-1",
     "10.1007/s11423-025-10549-z",
     "10.1007/s11423-026-10603-4",
     "10.1007/s11423-026-10605-2",
@@ -188,6 +190,7 @@
     "10.1007/s11423-026-10770-4",
     "10.1007/s11423-026-10771-3",
     "10.1007/s11423-026-10775-z",
+    "10.1016/j.compedu.2025.105241",
     "10.1016/j.compedu.2025.105472",
     "10.1016/j.compedu.2025.105485",
     "10.1016/j.compedu.2025.105492",
@@ -379,7 +382,9 @@
     "10.30191/ets.202610_29(4).rp16",
     "10.30191/ets.202610_29(4).rp18",
     "10.30191/ets.202610_29(4).rp19",
-    "10.30191/ets.202610_29(4).rp20"
+    "10.30191/ets.202610_29(4).rp20",
+    "10.30191/ets.202707_30(3).rp11",
+    "10.30191/ets.202710_30(4).rp05"
   ],
   "title_hashes": [
     "002b7da242e78733825663452e64b6868bb472e8",
@@ -482,6 +487,7 @@
     "3b292967c27b2941bb8234e0d1753cd2b223bde5",
     "3b53ab4a8b4ede6418f866ee6d9deb64c43bbb37",
     "3bb61ae9cecb5261d99c4bc43b96c6bd056e43b7",
+    "3bc5948a83b8beac7deb294c32d51cc2428efd91",
     "3c09588a87e78078dbec6772042abd5e198ee990",
     "3cd90691dfce8f045447848819c7c4119dd21dab",
     "3ddf06d8e0b1c025e8e0d4bf89f22bac542e8125",
@@ -510,6 +516,7 @@
     "4e176fe13dca3b83bc46b5394373322488c485ed",
     "4f382224b60fa4867d3ce9d2aa7a5b71028b8fcc",
     "4fe1035491d37a7ecec4f2ab2aafc0932f913962",
+    "4fefde6ed23795dc16de80943457a146fac734fe",
     "5023a95b6676d46ffb3279dbd31e120d46a35d5d",
     "50e122b7273e5c2eb815d425fbb7a42155f55f46",
     "50fb28bc30a0ce3542647a83a6a48cfa5cc95461",
@@ -538,6 +545,7 @@
     "5f3bf891bfa19aec9b5f00559f514f876cb7db1f",
     "6052eaacd13024263f0baf1cfaaf986a75bb159f",
     "6075a375abe3a018f847a8f2613e5df9a6a1f42b",
+    "610e7539a1b3f4f61b9a8e7e13fe76b8a86b2b79",
     "61d31f3d84d91184ff86d8c5fa166d0633adae42",
     "625c3145a11347a5d269dcaee0cb76464212ffa8",
     "62e0b83a7959ddc146f0bbbf198e3d62a1dedd3b",
@@ -642,6 +650,7 @@
     "a29d83301aa419a5bf9881a52ad84999100a972a",
     "a2a530cf23a2b398252f46d2ff9d09d79f8d4ee4",
     "a31b87c0bd55276c16c22db235b5c73a507f91e3",
+    "a327d5fccf5aa845a3f3e6466fbe6f875163763e",
     "a44a03ba72fa70beb44452804272acc735d1e53c",
     "a5495b7e7559bdff7f651c8adf5276f89e03877a",
     "a5a548594259de660e951db1276ee06466c71823",
@@ -712,6 +721,7 @@
     "d496df34f217f2fae69f793d346fca836858afb8",
     "d591170273739317b2e2c68b519d4a8636d38832",
     "d5b1e5b27458da74f08427cd61fbfb3b3381b777",
+    "d6802fadc1a221b4437c949bee987ef57e48ca0b",
     "d763960a9f4bfaa975744d751070c8a0ad9fcf37",
     "d7ea8ea1a8839ee2e235af1965a0f3815e004aae",
     "d801b419ad6a1d60e52d86085fde6d487ed6bc05",
@@ -4613,7 +4623,62 @@
       "date": "2026-07-02",
       "cited_by_count": 0,
       "abstract": "Background Peer feedback is widely used to enhance learning outcomes in online or blended learning. Previous research has suggested that online peer feedback could promote self‐regulation, while the precise role of self‐regulated learning in the relationship between specific types of received peer feedback and learning outcomes remains unclear. This knowledge gap limits the effective design of onl"
+    },
+    {
+      "_fp": "4fefde6ed23795dc16de80943457a146fac734fe",
+      "title": "AI-supported idea-developing discourse to foster professional agency within teacher communities for STEAM lesson design in knowledge building environment",
+      "doi": "10.1016/j.compedu.2025.105241",
+      "url": "https://doi.org/10.1016/j.compedu.2025.105241",
+      "authors": "Huang‐Yao Hong, Mei‐Ju Chen, Chih-Hsuan Chang, Li-Ting Tseng, Ching Sing Chai",
+      "venue": "C&E",
+      "date": "2025-01-08",
+      "cited_by_count": 57,
+      "abstract": ""
+    },
+    {
+      "_fp": "3bc5948a83b8beac7deb294c32d51cc2428efd91",
+      "title": "Teacher Mediation and the Contingent Promise of Generative AI in Mathematics Education",
+      "doi": "10.1002/jcal.70307",
+      "url": "https://doi.org/10.1002/jcal.70307",
+      "authors": "Allan M. Canonigo",
+      "venue": "JCAL",
+      "date": "2026-08-03",
+      "cited_by_count": 2,
+      "abstract": "Background The integration of generative AI (GenAI) into education, specifically into teaching and learning, offers potential for personalised learning, but at the same time, it poses a challenge to whether it fosters student agency. Moreover, it also threatens to exacerbate entrenched inequalities, which have the potential to create new barriers for most of the learners. A gap exists in understan"
+    },
+    {
+      "_fp": "a327d5fccf5aa845a3f3e6466fbe6f875163763e",
+      "title": "From dialogue to reasoning: An AI-driven role-play framework for elementary report writing",
+      "doi": "10.30191/ets.202707_30(3).rp11",
+      "url": "https://doi.org/10.30191/ets.202707_30(3).rp11",
+      "authors": "Chang-Yen Liao",
+      "venue": "ET&S",
+      "date": "2027-07-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "610e7539a1b3f4f61b9a8e7e13fe76b8a86b2b79",
+      "title": "Knowledge construction through social annotations: An epistemic network analysis of collaborative text study",
+      "doi": "10.30191/ets.202710_30(4).rp05",
+      "url": "https://doi.org/10.30191/ets.202710_30(4).rp05",
+      "authors": "Shai Goldfarb Cohen",
+      "venue": "ET&S",
+      "date": "2027-10-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "d6802fadc1a221b4437c949bee987ef57e48ca0b",
+      "title": "Scientific habits of arguing minds: enhancing online argumentation to foster SHOM",
+      "doi": "10.1007/s11423-025-10474-1",
+      "url": "https://doi.org/10.1007/s11423-025-10474-1",
+      "authors": "Ünal Çakıroğlu, Onurhan Güven, Havva Yaman, Ebru Mazlum Güven",
+      "venue": "ETR&D",
+      "date": "2025-02-28",
+      "cited_by_count": 3,
+      "abstract": "This paper reports on a study aiming at examining whether online argumentation enhance the teacher candidates’ scientific habits of mind (SHOM). The study was carried out as a pre-experimental design including pre and post-test. Scientific Habits of Mind scale, interviews and written arguments were used as data collection tools. Google Classroom, sentence openers, prompt questions and videos were "
     }
   ],
-  "last_updated": "2026-12-21T06:49:38.119478+00:00"
+  "last_updated": "2026-12-22T07:17:32.694046+00:00"
 }
