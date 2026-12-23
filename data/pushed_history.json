@@ -103,6 +103,7 @@
     "10.1002/jcal.70396",
     "10.1002/jcal.70397",
     "10.1002/jcal.70400",
+    "10.1007/s11423-025-10457-2",
     "10.1007/s11423-025-10474-1",
     "10.1007/s11423-025-10549-z",
     "10.1007/s11423-026-10603-4",
@@ -337,6 +338,7 @@
     "10.1111/bjet.70028",
     "10.1111/bjet.70029",
     "10.1111/bjet.70047",
+    "10.1111/bjet.70051",
     "10.1111/bjet.70056",
     "10.1111/bjet.70058",
     "10.1111/bjet.70067",
@@ -364,6 +366,7 @@
     "10.1111/jcal.13107",
     "10.1111/jcal.70010",
     "10.1111/jcal.70153",
+    "10.30191/ets.202601_29(1).sp06",
     "10.30191/ets.202604_29(2).sp02",
     "10.30191/ets.202604_29(2).sp05",
     "10.30191/ets.202604_29(2).sp07",
@@ -383,7 +386,9 @@
     "10.30191/ets.202610_29(4).rp18",
     "10.30191/ets.202610_29(4).rp19",
     "10.30191/ets.202610_29(4).rp20",
+    "10.30191/ets.202704_30(2).rp15",
     "10.30191/ets.202707_30(3).rp11",
+    "10.30191/ets.202710_30(4).rp01",
     "10.30191/ets.202710_30(4).rp05"
   ],
   "title_hashes": [
@@ -411,6 +416,7 @@
     "0e1e70e8219d7b55207f04df9521e402308a0617",
     "0ede04b2018c5319d69bd026a7dffea05f3894f8",
     "0f5b7868fd0793809c5b269c61f396d23fbafcf3",
+    "0fca94dfa4589ff9f02ffea0bfc77b20509d5dda",
     "117614d2e3627772c5db3e87a68793e2eb65702d",
     "118a413c5d7165f6880b27c24c72ea81ab322d62",
     "12579c1f082dc983dcf1bd3ae1fc16cf2c9b02f1",
@@ -431,6 +437,7 @@
     "1cd9b06467e70b1419e77e8e8b00863cd4de2427",
     "1d9d5e68f2f6e275a935fc0ff6b2b885ec70dc8b",
     "1df6d986c996a5bb7b616f3354aaa7855bd9ffe9",
+    "1e18cf7d0a18c0ce15c05a2cc4a891c6ff5dea12",
     "1e4a5902a98290788993e84f3d51354cda2710ad",
     "1f0947158c6f42e3d75418deb31f84bd76250861",
     "1fa25dcc7c4a04660655bcb5d7a5d9c5070da5e7",
@@ -471,6 +478,7 @@
     "3295c0b95e6071df9ccd04bd0a44993329dfb796",
     "32cc8bcb0b5bdcf8a51ab1299bc92abe8c57ecf5",
     "32d29ce4d6970cbd38d57b51503979aa552c0eec",
+    "335cd0c6ca43b1b6cabcda9eda801bc04e4c4162",
     "3376729912eb78ea5d1c96c97f0d9a305ed1ea7b",
     "33a4d7921d5e01dd02b1aaeba627b5ca068130c5",
     "340b697a60ec815105ddc79eb59276cab87fe824",
@@ -619,6 +627,7 @@
     "8e8056c3c51163ef7999a6c1ed84de98dcd3bfff",
     "8f09a9d9c55fbdaa6f7b3e839eebf0eaf2fba24d",
     "8f1e2839eb08f7221f2f84d8c4553d0f08e579d6",
+    "8f8cc58c421b120565badbd468c4d30c8da57081",
     "902785c031596e1b98d15a42c562efbb3ca133d6",
     "908ea42aed6649daa8dde32b87a8be13ae740683",
     "90911bc8157f1f92b1453bdbf62f1420754b7bdf",
@@ -706,6 +715,7 @@
     "c965e18f25a2f7f0f20550443cfd5aeb0b9265e0",
     "cbd60f8c8ecf5787bcd2a29bbea4afe586f0cae4",
     "cc52c26fb41f7b9bb342d6d9f1915179e4a758ad",
+    "cdee8b78488b2e08079de57278d0396d4a0b7b66",
     "ce12120177ddb393a48af94535a1545c2e36a5a8",
     "ce1ae90ed2144d27b87788d1ea1bb03b22a2a218",
     "ce8bc88ea2b3efa8a69bf9a87ea1740649800d2e",
@@ -4678,7 +4688,62 @@
       "date": "2025-02-28",
       "cited_by_count": 3,
       "abstract": "This paper reports on a study aiming at examining whether online argumentation enhance the teacher candidates’ scientific habits of mind (SHOM). The study was carried out as a pre-experimental design including pre and post-test. Scientific Habits of Mind scale, interviews and written arguments were used as data collection tools. Google Classroom, sentence openers, prompt questions and videos were "
+    },
+    {
+      "_fp": "0fca94dfa4589ff9f02ffea0bfc77b20509d5dda",
+      "title": "Transforming pedagogy with GenAI ‐supported formative assessment: Challenges for teacher education",
+      "doi": "10.1111/bjet.70051",
+      "url": "https://doi.org/10.1111/bjet.70051",
+      "authors": "Mary E. Webb, Arthur Galamba",
+      "venue": "BJET",
+      "date": "2026-02-12",
+      "cited_by_count": 37,
+      "abstract": "This article examines the challenges primary and secondary teachers face in implementing formative assessment, with a particular focus on the use of digital technologies and the emerging potential of artificial intelligence (AI), including generative AI (GenAI) and agentic AI. Drawing on empirical research and theoretical perspectives, we explore how formative assessment—an established pedagogical"
+    },
+    {
+      "_fp": "1e18cf7d0a18c0ce15c05a2cc4a891c6ff5dea12",
+      "title": "Generative AI and human mentorship in creative problem solving: A case study in a short-term K–12 sustainability workshop",
+      "doi": "10.30191/ets.202601_29(1).sp06",
+      "url": "https://doi.org/10.30191/ets.202601_29(1).sp06",
+      "authors": "Siyu Zha and Yingqing Xu Weijing Liu, Siyu Zha, Yi Xu",
+      "venue": "ET&S",
+      "date": "2026-01-01",
+      "cited_by_count": 1,
+      "abstract": "Despite the growing integration of generative AI (GAI) in education, its potential to support complex, collaborative learning—particularly when combined with human mentorship in creative problem solving (CPS) for sustainability—remains underexplored. This study examines how GAI and human mentorship jointly scaffold student learning across six CPS stages within Education for Sustainable Development"
+    },
+    {
+      "_fp": "8f8cc58c421b120565badbd468c4d30c8da57081",
+      "title": "Enhancing the flipped classroom model with generative AI and Metaverse technologies: insights from lag sequential and epistemic network analysis",
+      "doi": "10.1007/s11423-025-10457-2",
+      "url": "https://doi.org/10.1007/s11423-025-10457-2",
+      "authors": "Xiaoyan Chu, Minjuan Wang, J. Michael Spector, Nian‐Shing Chen, Ching Sing Chai et al.",
+      "venue": "ETR&D",
+      "date": "2025-02-17",
+      "cited_by_count": 51,
+      "abstract": ""
+    },
+    {
+      "_fp": "cdee8b78488b2e08079de57278d0396d4a0b7b66",
+      "title": "Enhancing pre-service teachers'TPACK through idea-centered pedagogy: A mixed-methods analysis of collaborative knowledge building",
+      "doi": "10.30191/ets.202704_30(2).rp15",
+      "url": "https://doi.org/10.30191/ets.202704_30(2).rp15",
+      "authors": "Chih-Hsuan Chang, Chih Hui Seet, Huang‐Yao Hong",
+      "venue": "ET&S",
+      "date": "2027-04-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "335cd0c6ca43b1b6cabcda9eda801bc04e4c4162",
+      "title": "Interpreting student-chatbot learning processes: Exploratory profiling of engagement patterns",
+      "doi": "10.30191/ets.202710_30(4).rp01",
+      "url": "https://doi.org/10.30191/ets.202710_30(4).rp01",
+      "authors": "Ziyan Che, Chee Kit Looi, Longkai Wu, Jiyuan Zeng",
+      "venue": "ET&S",
+      "date": "2027-10-01",
+      "cited_by_count": 0,
+      "abstract": ""
     }
   ],
-  "last_updated": "2026-12-22T07:17:32.694046+00:00"
+  "last_updated": "2026-12-23T06:52:53.741258+00:00"
 }
