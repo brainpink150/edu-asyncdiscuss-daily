@@ -1,6 +1,7 @@
 {
   "dois": [
     "10.1002/jcal.70171",
+    "10.1002/jcal.70173",
     "10.1002/jcal.70174",
     "10.1002/jcal.70181",
     "10.1002/jcal.70188",
@@ -336,6 +337,7 @@
     "10.1111/bjet.13559",
     "10.1111/bjet.13569",
     "10.1111/bjet.13604",
+    "10.1111/bjet.13611",
     "10.1111/bjet.13614",
     "10.1111/bjet.13615",
     "10.1111/bjet.70001",
@@ -373,6 +375,7 @@
     "10.1111/bjet.70102",
     "10.1111/bjet.70103",
     "10.1111/bjet.70104",
+    "10.1111/bjet.70108",
     "10.1111/jcal.13107",
     "10.1111/jcal.13114",
     "10.1111/jcal.70010",
@@ -380,6 +383,7 @@
     "10.1111/jcal.70153",
     "10.30191/ets.202601_29(1).sp06",
     "10.30191/ets.202604_29(2).sp02",
+    "10.30191/ets.202604_29(2).sp04",
     "10.30191/ets.202604_29(2).sp05",
     "10.30191/ets.202604_29(2).sp07",
     "10.30191/ets.202604_29(2).sp10",
@@ -402,6 +406,7 @@
     "10.30191/ets.202704_30(2).rp15",
     "10.30191/ets.202707_30(3).rp03",
     "10.30191/ets.202707_30(3).rp05",
+    "10.30191/ets.202707_30(3).rp10",
     "10.30191/ets.202707_30(3).rp11",
     "10.30191/ets.202710_30(4).rp01",
     "10.30191/ets.202710_30(4).rp05"
@@ -456,6 +461,7 @@
     "1e4a5902a98290788993e84f3d51354cda2710ad",
     "1ea260d694cfe3c51732f65e1e26d36975f43b10",
     "1f0947158c6f42e3d75418deb31f84bd76250861",
+    "1f3c28a01c8b5ca7c266fa8c80b762c7ef46ab01",
     "1fa25dcc7c4a04660655bcb5d7a5d9c5070da5e7",
     "1fef4f1a5044e2454aaad11b0a141a718f09d63c",
     "2027d4c89564386bdc5075a94fafdeaefe481fc1",
@@ -510,6 +516,7 @@
     "392a0229dd93d3f5f939fcdc4507a2e0bc2f3e37",
     "3abc64b0d2f6ea5823956996a58ecc41eeb088a7",
     "3b292967c27b2941bb8234e0d1753cd2b223bde5",
+    "3b48dbcd2a6d1ceedca82ff2abc3222e29c0cffd",
     "3b53ab4a8b4ede6418f866ee6d9deb64c43bbb37",
     "3bb61ae9cecb5261d99c4bc43b96c6bd056e43b7",
     "3bc5948a83b8beac7deb294c32d51cc2428efd91",
@@ -534,6 +541,7 @@
     "4822d3f964edf7cfe11a6a1287806b214589cb0f",
     "4a696db450079726d0749e6124d3b33a93821991",
     "4aa78a34e8ab31b2198e5ef8f2bd2a7bc7aff05d",
+    "4b6f5201706fab613e11d9aec68260b6521b1be1",
     "4bb483df0133296c9d0c343ce7d84c9217fcfc7a",
     "4c0ed596ca181926b413af5b88120f73b8d48545",
     "4c1e849ae5c80e2085eaed6de570ea8e96449832",
@@ -672,6 +680,7 @@
     "9cd35ea3d09e5698190c24e394b7252b7d1bfab4",
     "9d77d2cad67d575751f248ab3ece334a9d6d47e4",
     "9d8fda3e83650baa3eb0aa988c4a3ce63457b8ea",
+    "9da2c895e287dba356d384707140d56a76ca9550",
     "9e4634ee5ffe143dd1f3e6e14aeffad8107e6138",
     "9ec46ede795f2d23c37fd56d9297c4458113b19b",
     "9ed92a7e36eaaf587ecd533b499691eeeef03915",
@@ -738,6 +747,7 @@
     "c7c99c64b51b943e0cbbe870a00168ece9b6f777",
     "c8098fd9ea5e83103af23fe2c9478503d01c7040",
     "c828ff0ebb643865e788da603dc196d1b0825e0d",
+    "c91133c0f53550c822b549807e8994e492b9de4f",
     "c965e18f25a2f7f0f20550443cfd5aeb0b9265e0",
     "cbd60f8c8ecf5787bcd2a29bbea4afe586f0cae4",
     "cc52c26fb41f7b9bb342d6d9f1915179e4a758ad",
@@ -4938,7 +4948,62 @@
       "date": "2027-07-01",
       "cited_by_count": 0,
       "abstract": ""
+    },
+    {
+      "_fp": "1f3c28a01c8b5ca7c266fa8c80b762c7ef46ab01",
+      "title": "Rubrics-enhanced multi-agent system based on LLM for teaching behavior assessment: Design and application",
+      "doi": "10.30191/ets.202604_29(2).sp04",
+      "url": "https://doi.org/10.30191/ets.202604_29(2).sp04",
+      "authors": "Juan Niu, Xiuqin He, WANG Xu, Guangxin Han, JuHou HE",
+      "venue": "ET&S",
+      "date": "2026-04-01",
+      "cited_by_count": 0,
+      "abstract": "Consistent feedback and accurate assessments are essential for teachers’ professional development; however, the scarcity of experts often prevents teachers from receiving timely and targeted assessments in teaching practice. The emergence of multi-agent systems based on Large Language Models (LLMs) offers a promising solution to this challenge with its flexible collaboration mechanism. We develope"
+    },
+    {
+      "_fp": "3b48dbcd2a6d1ceedca82ff2abc3222e29c0cffd",
+      "title": "Group interaction patterns in generative AI ‐supported collaborative problem solving: Network analysis of the interactions among students and a GAI chatbot",
+      "doi": "10.1111/bjet.13611",
+      "url": "https://doi.org/10.1111/bjet.13611",
+      "authors": "Shihui Feng",
+      "venue": "BJET",
+      "date": "2025-06-27",
+      "cited_by_count": 84,
+      "abstract": "Collaborative problem solving (CPS) is an important skill enabling students to co‐construct knowledge and tackle complex problems through group interactions. While the importance of group interactions in CPS is well recognized, it is unclear how the emergence of generative artificial intelligence (GAI), with advanced cognitive support, may alter group dynamics in CPS. This study bridges this gap b"
+    },
+    {
+      "_fp": "9da2c895e287dba356d384707140d56a76ca9550",
+      "title": "Unveiling the Relationship Between Undergraduate Students' Emergent Roles and Learning Performance in Collaborative Argumentation‐Based Learning: Insights From Sequence Clustering and Entropy Analysis",
+      "doi": "10.1002/jcal.70173",
+      "url": "https://doi.org/10.1002/jcal.70173",
+      "authors": "Guoqing Lu, Yubei Chang, Xiaojuan Li, Xinxin Zheng",
+      "venue": "JCAL",
+      "date": "2025-12-09",
+      "cited_by_count": 1,
+      "abstract": "Background Roles are the socio‐cognitive interaction patterns in social learning. Analyzing emergent roles provides insights into how students naturally participate and contribute knowledge in productive collaborative argumentation‐based learning (CABLE). However, previous studies lack a comprehensive and in‐depth understanding of the emergent roles in CABLE. In addition, the relationship between "
+    },
+    {
+      "_fp": "4b6f5201706fab613e11d9aec68260b6521b1be1",
+      "title": "Generative AI, perceived learning, and assignment performance: Evidence of metacognitive miscalibration in teacher education",
+      "doi": "10.30191/ets.202707_30(3).rp10",
+      "url": "https://doi.org/10.30191/ets.202707_30(3).rp10",
+      "authors": "Funda Erdoğdu, Melek Atabay, Ünal Çakıroğlu",
+      "venue": "ET&S",
+      "date": "2027-07-01",
+      "cited_by_count": 0,
+      "abstract": ""
+    },
+    {
+      "_fp": "c91133c0f53550c822b549807e8994e492b9de4f",
+      "title": "Longitudinal insights into emotional engagement in student– AI dialogues",
+      "doi": "10.1111/bjet.70108",
+      "url": "https://doi.org/10.1111/bjet.70108",
+      "authors": "Xi Yu Lin, Lingfei Luan, Kristen Howell Gregory, Ken Luterbach, Yan Dai et al.",
+      "venue": "BJET",
+      "date": "2026-12-16",
+      "cited_by_count": 0,
+      "abstract": "Focusing on ChatGPT as a generative artificial intelligence (AI) tool, this study examined emotional expression in ChatGPT‐related and peer‐directed learning discourse. Emotional engagement is defined as the willingness to express emotions, particularly negative ones, and is measured through students' emotional openness in text‐based discourse. We focused on three research questions: (1) To what e"
     }
   ],
-  "last_updated": "2026-12-26T06:57:51.519561+00:00"
+  "last_updated": "2026-12-27T06:49:56.589582+00:00"
 }
