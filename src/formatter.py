@@ -8,8 +8,12 @@ from typing import List, Dict
 import html as html_lib
 
 
-def render_html(papers: List[Dict], lookback_days: int = 7) -> str:
-    """生成邮件 HTML 正文（适合在手机邮件客户端阅读）。"""
+def render_html(papers: List[Dict], lookback_days: int = 7, cn_issue: Dict = None) -> str:
+    """生成邮件 HTML 正文（适合在手机邮件客户端阅读）。
+
+    cn_issue: 可选，中文 C 刊某一期的目次数据（见 cn_journals.pick_daily_issue）。
+              传入时在末尾追加「中文 C 刊目次」板块。
+    """
     today_str = datetime.now().strftime("%Y-%m-%d")
     subtitle = f"近 {lookback_days} 天 · 教育技术学权威期刊"
     count = len(papers)
@@ -38,6 +42,9 @@ def render_html(papers: List[Dict], lookback_days: int = 7) -> str:
         )
         for idx, p in enumerate(papers, 1):
             html_parts.append(_paper_card_html(idx, p))
+
+    if cn_issue:
+        html_parts.append(_cn_issue_html(cn_issue))
 
     html_parts.append(
         '<div style="margin-top:24px;padding-top:14px;border-top:1px solid #e5e5ea;font-size:11px;color:#86868b;line-height:1.6;">'
@@ -110,7 +117,7 @@ def _paper_card_html(idx: int, p: Dict) -> str:
 """.strip()
 
 
-def render_markdown(papers: List[Dict], lookback_days: int = 7) -> str:
+def render_markdown(papers: List[Dict], lookback_days: int = 7, cn_issue: Dict = None) -> str:
     """生成 Markdown 版本（调试 / 归档用）。"""
     today_str = datetime.now().strftime("%Y-%m-%d")
     lines = [
@@ -120,6 +127,9 @@ def render_markdown(papers: List[Dict], lookback_days: int = 7) -> str:
     ]
     if not papers:
         lines.append("今天暂无符合关键词的最新文献，明天继续。")
+        if cn_issue:
+            lines.append("")
+            lines.append(_cn_issue_markdown(cn_issue))
         return "\n".join(lines)
 
     lines.append(f"为今日筛选到 **{len(papers)}** 篇主题相关文献。\n")
@@ -144,4 +154,91 @@ def render_markdown(papers: List[Dict], lookback_days: int = 7) -> str:
             lines.append(f"> {abstract}")
         lines.append("\n---\n")
 
+    if cn_issue:
+        lines.append(_cn_issue_markdown(cn_issue))
+
+    return "\n".join(lines)
+
+
+# ---------------------------------------------------------------------------
+# 中文 C 刊目次板块（2026-12-28 加入）
+# ---------------------------------------------------------------------------
+def _cn_issue_html(issue: Dict) -> str:
+    name = html_lib.escape(issue.get("journal", ""))
+    label = html_lib.escape(issue.get("issue_label", ""))
+    url = html_lib.escape(issue.get("issue_url", ""), quote=True)
+    arts = issue.get("articles", [])
+
+    parts = [
+        '<div style="margin-top:30px;border-top:2px solid #1d1d1f;padding-top:16px;">',
+        f'  <h2 style="margin:0 0 6px;font-size:18px;color:#1d1d1f;">📖 中文 C 刊目次</h2>',
+        f'  <p style="margin:0 0 16px;font-size:13px;color:#6e6e73;">'
+        f'《{name}》{label} · 共 {len(arts)} 篇'
+        + (f' · <a href="{url}" style="color:#0066cc;">目次原页</a>' if url else "")
+        + '</p>',
+    ]
+    for idx, a in enumerate(arts, 1):
+        title = html_lib.escape(a.get("title") or "(无标题)")
+        meta = " · ".join(
+            x for x in [a.get("authors", ""), a.get("pages", "")] if x
+        )
+        abstract = a.get("abstract", "")
+        a_url = html_lib.escape(a.get("url", ""), quote=True)
+        parts.append(
+            '<div style="margin:0 0 16px;padding:12px 14px;background:#f5f5f7;border-radius:8px;">'
+        )
+        if a_url:
+            parts.append(
+                f'  <div style="font-size:14px;font-weight:600;line-height:1.5;">'
+                f'{idx}. <a href="{a_url}" style="color:#1d1d1f;text-decoration:none;">{title}</a></div>'
+            )
+        else:
+            parts.append(
+                f'  <div style="font-size:14px;font-weight:600;line-height:1.5;">{idx}. {title}</div>'
+            )
+        if meta:
+            parts.append(
+                f'  <div style="margin-top:3px;font-size:11px;color:#86868b;">'
+                f'{html_lib.escape(meta)}</div>'
+            )
+        if abstract:
+            parts.append(
+                f'  <div style="margin-top:8px;font-size:12px;line-height:1.75;color:#3a3a3c;">'
+                f'{html_lib.escape(abstract)}</div>'
+            )
+        else:
+            parts.append(
+                '  <div style="margin-top:8px;font-size:11px;color:#86868b;font-style:italic;">'
+                '（该刊官网未提供在线摘要）</div>'
+            )
+        parts.append('</div>')
+    parts.append('</div>')
+    return "\n".join(parts)
+
+
+def _cn_issue_markdown(issue: Dict) -> str:
+    lines = [
+        "---",
+        "",
+        f"## 📖 中文 C 刊目次 · 《{issue.get('journal','')}》{issue.get('issue_label','')}",
+        "",
+        f"共 {len(issue.get('articles', []))} 篇",
+    ]
+    if issue.get("issue_url"):
+        lines.append(f"目次原页：{issue['issue_url']}")
+    lines.append("")
+    for idx, a in enumerate(issue.get("articles", []), 1):
+        lines.append(f"### {idx}. {a.get('title','')}")
+        meta = " · ".join(x for x in [a.get("authors", ""), a.get("pages", "")] if x)
+        if meta:
+            lines.append(f"{meta}  ")
+        if a.get("url"):
+            lines.append(f"- 链接：{a['url']}")
+        if a.get("abstract"):
+            lines.append("")
+            lines.append(f"> {a['abstract']}")
+        else:
+            lines.append("")
+            lines.append("> （该刊官网未提供在线摘要）")
+        lines.append("")
     return "\n".join(lines)
