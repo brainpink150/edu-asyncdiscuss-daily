@@ -1,12 +1,13 @@
 """
 教育技术学每日文献推送 —— 主入口
 
-每天从 OpenAlex / Crossref 检索中英两种语种的文献，
-按"外文 3 + 中文 2"配额组合，经历史去重后推送至邮箱。
+每天两件事，合成一封邮件：
+1. 外文文献：OpenAlex 走 A–E 五块布尔检索式（交叉层 3 篇 + 常规层 2 篇），
+   经推送历史去重后推送。
+2. 中文 C 刊目次：8 本 CSSCI 期刊轮换，每天推 1 本 1 期的全部题目 + 摘要
+   （见 src/fetchers/cn_journals.py），有最新未推期就推最新的，没有则按期次倒序。
 
-如果中文期刊数据源不足，会自动：
-1. 用更宽关键词 + 更长时间窗口再试一次
-2. 仍不足时，用高相关外文候选补齐到 5 篇（日志会写明）
+两条链路互相独立：中文官网抓不到只跳过该板块，不影响外文主流程。
 """
 
 import logging
@@ -23,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from dotenv import load_dotenv
 
 from src.fetchers.journals import INTERNATIONAL_JOURNALS, DOMESTIC_JOURNALS
-from src.fetchers import openalex, crossref
+from src.fetchers import openalex, crossref, cn_journals
 from src import history
 from src.formatter import render_html, render_markdown
 from src.notifier import send_email
@@ -185,6 +186,9 @@ CLASSIC_FALLBACK = int(os.getenv("CLASSIC_FALLBACK", "3"))
 # 2026-09-29 实测：GitHub Actions 的共享 IP 上 OpenAlex 限流很严，
 # 第 1 组拿到数据后第 2 组起连续 429（2 秒间隔不够），提到 8 秒后改善。
 GROUP_INTERVAL = int(os.getenv("GROUP_INTERVAL", "8"))
+
+# 中文 C 刊目次板块开关（0 = 关闭，仍保留代码与配置）
+CN_ISSUE_ENABLED = os.getenv("CN_ISSUE_ENABLED", "1") != "0"
 
 
 def _to_crossref_query(openalex_query: str) -> str:
@@ -480,9 +484,24 @@ def run_pipeline(lookback_days: int = None) -> dict:
         _write_summary(summary)
         return summary
 
+    # 3.5 中文 C 刊目次（独立链路：抓不到只跳过板块，不影响外文主流程）
+    cn_issue = None
+    if CN_ISSUE_ENABLED:
+        try:
+            cn_issue, _ = cn_journals.pick_daily_issue()
+            if cn_issue:
+                logger.info(
+                    f"中文目次：{cn_issue['journal']} {cn_issue['issue_label']}"
+                    f"（{len(cn_issue['articles'])} 篇）"
+                )
+            else:
+                logger.info("中文目次：8 本均无可推期次，今日板块跳过")
+        except Exception as e:
+            logger.warning(f"中文目次链路异常，跳过板块：{type(e).__name__}: {e}")
+
     # 4. 格式化
-    html_body = render_html(top_papers, lookback_days=lookback_days)
-    md_body = render_markdown(top_papers, lookback_days=lookback_days)
+    html_body = render_html(top_papers, lookback_days=lookback_days, cn_issue=cn_issue)
+    md_body = render_markdown(top_papers, lookback_days=lookback_days, cn_issue=cn_issue)
 
     archive_dir = Path("archive")
     archive_dir.mkdir(exist_ok=True)
@@ -524,6 +543,10 @@ def run_pipeline(lookback_days: int = None) -> dict:
         "classic_mode": is_classic_mode,
         "status": "sent" if sent else "send_failed",
         "subject": subject,
+        "cn_issue": (
+            f"{cn_issue['journal']} {cn_issue['issue_label']}"
+            f"（{len(cn_issue['articles'])} 篇）" if cn_issue else None
+        ),
         "papers": [
             {"title": p.get("title"), "doi": p.get("doi"), "venue": p.get("venue")}
             for p in top_papers
