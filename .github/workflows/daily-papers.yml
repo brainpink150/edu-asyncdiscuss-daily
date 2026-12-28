@@ -31,6 +31,10 @@ on:
         description: "候选耗尽时改推几篇经典高引回顾（0=关闭）"
         required: false
         default: "3"
+      cn_issue_enabled:
+        description: "是否追加中文 C 刊目次板块（0=关闭）"
+        required: false
+        default: "1"
 
 # 防止并发：上一次没跑完就跳过
 concurrency:
@@ -80,6 +84,7 @@ jobs:
           EN_QUOTA: ${{ github.event.inputs.en_quota || '5' }}
           ZH_QUOTA: ${{ github.event.inputs.zh_quota || '0' }}
           CLASSIC_FALLBACK: ${{ github.event.inputs.classic_fallback || '3' }}
+          CN_ISSUE_ENABLED: ${{ github.event.inputs.cn_issue_enabled || '1' }}
           PER_PAGE: "200"
           # 可选：换成自己的邮箱，让 OpenAlex 给你更高速率
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
@@ -102,7 +107,7 @@ jobs:
         run: |
           git config user.name "daily-papers-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/pushed_history.json
+          git add data/
           if git diff --cached --quiet; then
             echo "无历史变更，无需 commit"
           else
